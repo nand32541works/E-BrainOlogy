@@ -1,0 +1,703 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="E-BrainOlogy - Learn, Grow and Achieve through industry-focused courses, internships and career support.">
+    <title>E-BrainOlogy | Learn • Grow • Achieve</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/courses.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="home.html" class="brand">
+            <img src="images/Logo.png"
+            alt="E-BrainOlogy Logo"
+            class="brand-logo">
+        </a>
+        <nav class="nav-links" id="navLinks">
+            <a href="home.html" class="active">Home</a>
+            <div class="nav-dropdown">
+                <a href="#about">About Us <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="about1.html">About E-BrainOlogy</a>
+                    <a href="about2.html">Our Mission</a>
+                    <a href="about3.html">Our Team</a>
+                </div>
+            </div>
+            <div class="nav-dropdown">
+                <a href="#courses">Courses <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="courses1.html">Technical Courses</a>
+                    <a href="courses2.html">Business Courses</a>
+                    <a href="courses3.html">Professional Courses</a>
+                </div>
+            </div>
+            <a href="Certification.html">Certification</a>
+            <div class="nav-dropdown">
+                <a href="#placement">Placement <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="placement1.html">Careers Providing</a>
+                    <a href="placement2.html">Career Support</a>
+                    <a href="placement3.html">Placement Assistance</a>
+                </div>
+            </div>
+            <div class="nav-dropdown">
+                <a href="#resources">Resources <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="resources1.html">Learning Materials</a>
+                    <a href="resources2.html">Blogs</a>
+                    <a href="resources3.html">FAQs</a>
+                </div>
+            </div>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="search-button" aria-label="Search" onclick="openSearch()">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <a href="register.html" class="get-started">
+                Get Started <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero course-hero">
+            <div class="page-hero-inner">
+                <span class="eyebrow">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    EXPLORE TECHNICAL LEARNING
+                </span>
+                <h1>
+                    Build Skills.
+                    <span>Shape Your Future.</span>
+                </h1>
+                <p>
+                    Explore technology-focused courses designed to help
+                    you develop practical knowledge, strengthen your
+                    technical abilities and prepare for future opportunities.
+                </p>
+                <div class="breadcrumbs">
+                    <a href="home.html">Home</a>
+                    <i class="fa-solid fa-angle-right"></i>
+                    <span>Technical Courses</span>
+                </div>
+            </div>
+            <div class="hero-orbit course-hero-orbit">
+                <div class="orbit-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+            </div>
+        </section>
+        <section class="course-navigation-section" style="margin-top: 20px;">
+            <div class="course-navigation-content">
+                <span class="section-kicker" style="color: #00b99c;">
+                    "EXPLORE MORE LEARNING PATHS"
+                </span>
+                <h2>
+                    Discover more
+                    <span>learning opportunities.</span>
+                </h2>
+                <p>
+                    Explore our different course categories and find
+                    the learning path that matches your goals.
+                </p>
+                <div class="course-navigation-buttons">
+                    <a href="courses1.html" class="course-nav-btn">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        Technical Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="courses2.html" class="course-nav-btn">
+                        <i class="fa-solid fa-briefcase"></i>
+                        Business Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="courses3.html" class="course-nav-btn">
+                        <i class="fa-solid fa-user-tie"></i>
+                        Professional Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="section courses-intro" style="margin-top: -70px;">
+            <div class="courses-intro-content">
+                <span class="section-kicker">
+                    "LEARN TECHNOLOGY WITH PURPOSE"
+                </span>
+                <h2>
+                    Discover courses that
+                    <span>move you forward.</span>
+                </h2>
+                <p class="courses-intro-lead">
+                    Turn your curiosity into technical knowledge and
+                    your knowledge into practical skills.
+                </p>
+                <p>
+                    At E-BrainOlogy, our technical learning categories
+                    cover important areas of the technology landscape.
+                    Explore programming, web development, data,
+                    artificial intelligence and other emerging fields
+                    to discover the learning path that interests you.
+                </p>
+                <div class="courses-intro-points">
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Build strong technical foundations</span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Explore practical learning opportunities</span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Develop skills for a changing technology landscape</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses-intro-visual">
+                <div class="courses-visual-decoration"></div>
+                <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1100&q=85"
+                    alt="Learners exploring technology and digital skills"
+                >
+                <div class="courses-floating-card">
+                    <div class="courses-floating-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div>
+                        <strong>Keep Learning</strong>
+                        <small>Keep Growing</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section technical-courses-section">
+            <div class="section-heading">
+                <span class="section-kicker" style="color: #00b99c;">
+                    "EXPLORE OUR LEARNING CATEGORIES"
+                </span>
+                <h2>
+                    Technical Courses for
+                    <span>Tomorrow's Skills</span>
+                </h2>
+                <p>
+                    Explore different technical domains, discover new
+                    technologies and choose the direction that matches
+                    your interests and career goals.
+                </p>
+            </div>
+            <div class="technical-course-grid">
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=85"
+                            alt="Python programming on a computer"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">PROGRAMMING</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon blue">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                        <h3>Python Programming</h3>
+                        <p>
+                            Learn programming fundamentals, problem-solving,
+                            data structures and Python applications.
+                        </p>
+                        <div class="course-topics">
+                            <span>Python Basics</span>
+                            <span>OOP</span>
+                            <span>Problem Solving</span>
+                        </div>
+                        <a href="course-python.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=85"
+                            alt="Java programming and software development"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">PROGRAMMING</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon orange">
+                            <i class="fa-brands fa-java"></i>
+                        </div>
+                        <h3>Java Programming</h3>
+                        <p>
+                            Understand object-oriented programming,
+                            Java fundamentals and application development.
+                        </p>
+                        <div class="course-topics">
+                            <span>Java Basics</span>
+                            <span>OOP</span>
+                            <span>Collections</span>
+                        </div>
+                        <a href="course-java.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=85"
+                            alt="C++ coding and software development"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">PROGRAMMING</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon violet">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>C and C++ Programming</h3>
+                        <p>
+                            Develop programming logic and understand
+                            fundamental concepts of C and C++.
+                        </p>
+                        <div class="course-topics">
+                            <span>C Language</span>
+                            <span>C++</span>
+                            <span>Data Structures</span>
+                        </div>
+                        <a href="course-c-cpp.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=85"
+                            alt="Web developer working on a website"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">DEVELOPMENT</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon teal">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>
+                            Learn to create modern websites using
+                            front-end and back-end development technologies.
+                        </p>
+                        <div class="course-topics">
+                            <span>HTML & CSS</span>
+                            <span>JavaScript</span>
+                            <span>Web Design</span>
+                        </div>
+                        <a href="course-web-development.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=85"
+                            alt="Data analytics and visualization dashboard"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">DATA & ANALYTICS</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon blue">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3>Data Analytics</h3>
+                        <p>
+                            Explore data analysis, visualization and
+                            techniques for understanding information.
+                        </p>
+                        <div class="course-topics">
+                            <span>Excel</span>
+                            <span>SQL</span>
+                            <span>Power BI</span>
+                        </div>
+                        <a href="course-data-analytics.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=85"
+                            alt="Artificial intelligence and machine learning concept"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">EMERGING TECHNOLOGY</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon violet">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <h3>AI & Machine Learning</h3>
+                        <p>
+                            Discover artificial intelligence, machine
+                            learning fundamentals and intelligent applications.
+                        </p>
+                        <div class="course-topics">
+                            <span>AI Basics</span>
+                            <span>Machine Learning</span>
+                            <span>Python</span>
+                        </div>
+                        <a href="course-ai-ml.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=85"
+                            alt="Cybersecurity technology and digital protection"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">CYBERSECURITY</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon teal">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3>Cybersecurity</h3>
+                        <p>
+                            Understand digital security, network protection
+                            and fundamental cybersecurity practices.
+                        </p>
+                        <div class="course-topics">
+                            <span>Network Security</span>
+                            <span>Security Basics</span>
+                            <span>Hacking</span>
+                        </div>
+                        <a href="course-cybersecurity.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=85"
+                            alt="Cloud computing and global digital infrastructure"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">CLOUD TECHNOLOGY</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon orange">
+                            <i class="fa-solid fa-cloud"></i>
+                        </div>
+                        <h3>Cloud Computing</h3>
+                        <p>
+                            Explore cloud concepts, computing infrastructure
+                            and modern cloud-based services.
+                        </p>
+                        <div class="course-topics">
+                            <span>Cloud Basics</span>
+                            <span>AWS Concepts</span>
+                            <span>Deployment</span>
+                        </div>
+                        <a href="course-cloud-computing.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=85"
+                            alt="Electronics and Internet of Things technology"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">EMERGING TECHNOLOGY</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon blue">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h3>Internet of Things (IoT)</h3>
+                        <p>
+                            Explore connected devices, sensors and
+                            the fundamentals of smart technology systems.
+                        </p>
+                        <div class="course-topics">
+                            <span>IoT Basics</span>
+                            <span>Sensors</span>
+                            <span>Smart Systems</span>
+                        </div>
+                        <a href="course-iot.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=85"
+                            alt="Software development with programming code"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">SOFTWARE QUALITY & TESTING</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <span class="course-category">Software Development</span>
+                        <h3>Software Testing</h3>
+                        <p>
+                            Learn software testing concepts, test case design,
+                            bug reporting and quality assurance techniques.
+                        </p>
+                        <div class="course-topics">
+                            <span>Manual Testing</span>
+                            <span>Automation Basics</span>
+                            <span>Pipelines</span>
+                            <span>Quality Assurance</span>
+                        </div>
+                        <a href="course-software-testing.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=85"
+                            alt="Database management and data storage"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">DATA MANAGEMENT TECHNOLOGY</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <span class="course-category">Computer Science</span>
+                        <h3>Database Management</h3>
+                        <p>
+                            Understand how databases work and develop practical
+                            skills in storing, managing and retrieving data.
+                        </p>
+                        <div class="course-topics">
+                            <span>SQL</span>
+                            <span>MySQL</span>
+                            <span>MongoDB</span>
+                            <span>Database Operation</span>
+                            <span>Database Design</span>
+                        </div>
+                        <a href="course-database-management.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=900&q=85"
+                            alt="Mobile app development and smartphone interface"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">MOBILE APPLICATION TECHNOLOGY</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <span class="course-category">Application Development</span>
+                        <h3>Mobile App Development</h3>
+                        <p>
+                            Explore mobile application development fundamentals
+                            and learn how to build user-friendly applications.
+                        </p>
+                        <div class="course-topics">
+                            <span>App Development</span>
+                            <span>UI/UX Design</span>
+                            <span>Wireframing</span>
+                            <span>Mobile Technologies</span>
+                        </div>
+                        <a href="course-mobile-app-development.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="section technical-benefits-section">
+            <div class="section-heading">
+                <span class="section-kicker" style="color: #00b99c;">
+                    "YOUR LEARNING ADVANTAGE"
+                </span>
+                <h2>
+                    More than learning.
+                    <span>Build real capabilities.</span>
+                </h2>
+                <p>
+                    Develop a learning mindset that connects technical
+                    knowledge with practical understanding.
+                </p>
+            </div>
+            <div class="technical-benefits-grid">
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon blue">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3>Structured Learning</h3>
+                    <p>
+                        Build your understanding through organized
+                        topics and progressive learning.
+                    </p>
+                </article>
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon teal">
+                        <i class="fa-solid fa-laptop-file"></i>
+                    </div>
+                    <h3>Practical Knowledge</h3>
+                    <p>
+                        Connect theoretical concepts with practical
+                        exercises and real-world applications.
+                    </p>
+                </article>
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon violet">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <h3>Problem-Solving Skills</h3>
+                    <p>
+                        Strengthen logical thinking, creativity
+                        and technical problem-solving abilities.
+                    </p>
+                </article>
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon orange">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                    <h3>Career Development</h3>
+                    <p>
+                        Prepare yourself to explore technical
+                        opportunities and future career pathways.
+                    </p>
+                </article>
+            </div>
+        </section>
+        <section class="technical-journey-section">
+            <div class="technical-journey-content">
+                <span class="section-kicker">
+                    YOUR NEXT STEP STARTS HERE
+                </span>
+                <h2>
+                    Every expert begins
+                    <span>with a first step.</span>
+                </h2>
+                <p>
+                    Whether you are starting from the basics or
+                    expanding your existing knowledge, choose a
+                    technical learning path and move forward with
+                    confidence.
+                </p>
+                <a href="register.html" class="btn-light">
+                    Start Your Learning Journey
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="technical-journey-decoration">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" id="contact">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="home.html" class="brand">
+                    <img src="images/Logo1.png"
+                    alt="E-BrainOlogy Logo"
+                    class="footer-logo">
+                </a>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="home.html">Home</a>
+                <a href="about1.html">About Us</a>
+                <a href="courses1.html">Courses</a>
+                <a href="certification.html">Certification</a>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <a href="placement3.html">Placement Assistance</a>
+                <a href="resources1.html">FAQs</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+            <div class="footer-column">
+                <h3>Connect With Us</h3>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="youtube" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="#" class="instagram" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+                <a href="mailto:info@ebrainology.com" class="footer-contact">
+                    <i class="fa-regular fa-envelope"></i>
+                    info@ebrainology.com
+                </a>
+                <a href="tel:+918100402401" class="footer-contact">
+                    <i class="fa-solid fa-phone"></i>
+                    +91 81004 02401
+                </a>
+            </div>
+            <div class="footer-column newsletter">
+                <h3>Subscribe to Our Newsletter</h3>
+                <p>Get the latest updates and offers</p>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Your Email Address"
+                        required
+                    >
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>
+                © 2026 E-BrainOlogy. All Rights Reserved.
+                &nbsp; | &nbsp;
+                Learn • Grow • Achieve
+            </div>
+            <div>
+                Made with <i class="fa-solid fa-heart heart"></i>
+                for a Better Tomorrow
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

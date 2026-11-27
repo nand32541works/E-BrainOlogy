@@ -1,0 +1,640 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="E-BrainOlogy - Learn, Grow and Achieve through industry-focused courses, internships and career support.">
+    <title>E-BrainOlogy | Learn • Grow • Achieve</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/courses.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="home.html" class="brand">
+            <img src="images/Logo.png"
+            alt="E-BrainOlogy Logo"
+            class="brand-logo">
+        </a>
+        <nav class="nav-links" id="navLinks">
+            <a href="home.html" class="active">Home</a>
+            <div class="nav-dropdown">
+                <a href="#about">About Us <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="about1.html">About E-BrainOlogy</a>
+                    <a href="about2.html">Our Mission</a>
+                    <a href="about3.html">Our Team</a>
+                </div>
+            </div>
+            <div class="nav-dropdown">
+                <a href="#courses">Courses <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="courses1.html">Technical Courses</a>
+                    <a href="courses2.html">Business Courses</a>
+                    <a href="courses3.html">Professional Courses</a>
+                </div>
+            </div>
+            <a href="Certification.html">Certification</a>
+            <div class="nav-dropdown">
+                <a href="#placement">Placement <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="placement1.html">Careers Providing</a>
+                    <a href="placement2.html">Career Support</a>
+                    <a href="placement3.html">Placement Assistance</a>
+                </div>
+            </div>
+            <div class="nav-dropdown">
+                <a href="#resources">Resources <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="resources1.html">Learning Materials</a>
+                    <a href="resources2.html">Blogs</a>
+                    <a href="resources3.html">FAQs</a>
+                </div>
+            </div>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="search-button" aria-label="Search" onclick="openSearch()">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <a href="register.html" class="get-started">
+                Get Started <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero course-hero">
+            <div class="page-hero-inner">
+                <span class="eyebrow">
+                    <i class="fa-solid fa-briefcase"></i>
+                    EXPLORE BUSINESS LEARNING
+                </span>
+                <h1>
+                    Develop Skills.
+                    <span>Lead Your Future.</span>
+                </h1>
+                <p>
+                    Explore business-focused courses designed to strengthen
+                    your management knowledge, develop professional skills,
+                    enhance strategic thinking and prepare you for real-world
+                    business opportunities.
+                </p>
+                <div class="breadcrumbs">
+                    <a href="home.html">Home</a>
+                    <i class="fa-solid fa-angle-right"></i>
+                    <a href="courses1.html">Technical Courses</a>
+                    <i class="fa-solid fa-angle-right"></i>
+                    <span>Business Courses</span>
+                </div>
+            </div>
+            <div class="hero-orbit course-hero-orbit">
+                <div class="orbit-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+            </div>
+        </section>
+        <section class="course-navigation-section" style="margin-top: 20px;">
+            <div class="course-navigation-content">
+                <span class="section-kicker" style="color: #00b99c;">
+                    "EXPLORE MORE LEARNING PATHS"
+                </span>
+                <h2>
+                    Discover more
+                    <span>learning opportunities.</span>
+                </h2>
+                <p>
+                    Explore our different course categories and find the learning path that matches your goals.
+                </p>
+                <div class="course-navigation-buttons">
+                    <a href="courses1.html" class="course-nav-btn">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        Technical Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="courses2.html" class="course-nav-btn">
+                        <i class="fa-solid fa-briefcase"></i>
+                        Business Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="courses3.html" class="course-nav-btn">
+                        <i class="fa-solid fa-user-tie"></i>
+                        Professional Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="section courses-intro" style="margin-top: -70px;">
+            <div class="courses-intro-content">
+                <span class="section-kicker">
+                    "BUILD YOUR BUSINESS KNOWLEDGE"
+                </span>
+                <h2>
+                    Develop skills that
+                    <span>drive business forward.</span>
+                </h2>
+                <p class="courses-intro-lead">
+                    Turn your ideas into business knowledge and
+                    your potential into professional capabilities.
+                </p>
+                <p>
+                    At E-BrainOlogy, our business courses help learners
+                    explore essential areas of the modern business world.
+                    Discover opportunities in management, marketing,
+                    finance, entrepreneurship, business analytics and
+                    other business-related fields to find the right
+                    learning path for your ambitions.
+                </p>
+                <div class="courses-intro-points">
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Understand essential business concepts</span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Develop management and analytical skills</span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Explore opportunities across business domains</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses-intro-visual">
+                <div class="courses-visual-decoration"></div>
+                <img
+                    src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85"
+                    alt="Professionals collaborating on business ideas"
+                    loading="lazy"
+                >
+                <div class="courses-floating-card">
+                    <div class="courses-floating-icon">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <div>
+                        <strong>Think Business</strong>
+                        <small>Grow Professionally</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section technical-courses-section">
+            <div class="section-heading">
+                <span class="section-kicker" style="color: #00b99c;">
+                    "EXPLORE OUR BUSINESS LEARNING CATEGORIES"
+                </span>
+                <h2>
+                    Business Courses for
+                    <span>Professional Growth</span>
+                </h2>
+                <p>
+                    Explore essential business domains, develop valuable
+                    professional knowledge and discover learning paths
+                    that support your business and career ambitions.
+                </p>
+            </div>
+            <div class="technical-course-grid">
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=85"
+                            alt="Business analytics and data dashboard"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">BUSINESS ANALYTICS</span>
+                    </div>
+
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon blue">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+                        <h3>Business Analytics</h3>
+                        <p>
+                            Learn to interpret business data, identify trends
+                            and support informed decision-making through
+                            analytical techniques.
+                        </p>
+                        <div class="course-topics">
+                            <span>Excel</span>
+                            <span>Power BI</span>
+                            <span>Business Intelligence</span>
+                        </div>
+                        <a href="course-business-analytics.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=800&q=85"
+                            alt="Digital marketing and online promotion"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">DIGITAL BUSINESS</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon orange">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <h3>Digital Marketing</h3>
+                        <p>
+                            Understand digital marketing strategies and learn
+                            how businesses build their online presence,
+                            reach audiences and products.
+                        </p>
+                        <div class="course-topics">
+                            <span>SEO</span>
+                            <span>Social Media</span>
+                            <span>Content Marketing</span>
+                        </div>
+                        <a href="course-digital-marketing.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=85"
+                            alt="Financial planning and management"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">FINANCE & ACCOUNTING</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon teal">
+                            <i class="fa-solid fa-coins"></i>
+                        </div>
+                        <h3>Financial Management</h3>
+                        <p>
+                            Explore financial planning, budgeting,
+                            accounting principles and the fundamentals
+                            of managing business finances.
+                        </p>
+                        <div class="course-topics">
+                            <span>Accounting</span>
+                            <span>Budgeting</span>
+                            <span>Financial Planning</span>
+                        </div>
+                        <a href="course-financial-management.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=85"
+                            alt="Human resource management and teamwork"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">PEOPLE MANAGEMENT</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon violet">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <h3>HR Management</h3>
+                        <p>
+                            Understand recruitment, employee engagement,
+                            performance management and essential HR
+                            practices within organizations.
+                        </p>
+                        <div class="course-topics">
+                            <span>Recruitment</span>
+                            <span>Employee Relations</span>
+                            <span>HRIS / HRMS</span>
+                            <span>HR Operations</span>
+                        </div>
+                        <a href="course-human-resource-management.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=85"
+                            alt="Project planning and management"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">MANAGEMENT & STRATEGY</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon blue">
+                            <i class="fa-solid fa-list-check"></i>
+                        </div>
+                        <h3>Project Management</h3>
+                        <p>
+                            Develop an understanding of project planning,
+                            task coordination, resource management
+                            and project execution.
+                        </p>
+                        <div class="course-topics">
+                            <span>Project Planning</span>
+                            <span>Agile Basics</span>
+                            <span>Management</span>
+                            <span>Resource Allocation</span>
+                        </div>
+                        <a href="course-project-management.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=85"
+                            alt="Entrepreneurs collaborating on business ideas"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">BUSINESS INNOVATION</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon orange">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3>Entrepreneurship</h3>
+                        <p>
+                            Explore business ideas, startup fundamentals,
+                            opportunity identification and the basics
+                            of building a business.
+                        </p>
+                        <div class="course-topics">
+                            <span>Startup Basics</span>
+                            <span>Business Models</span>
+                            <span>Innovation</span>
+                            <span>Market Research</span>
+                        </div>
+                        <a href="course-entrepreneurship.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=85"
+                            alt="Business professionals communicating in a meeting"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">BUSINESS SKILLS</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon teal">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <h3>Business Communication</h3>
+                        <p>
+                            Improve professional communication through
+                            presentations, business writing, teamwork
+                            and effective workplace interactions.
+                        </p>
+                        <div class="course-topics">
+                            <span>Business Writing</span>
+                            <span>Marketing</span>
+                            <span>Communication</span>
+                        </div>
+                        <a href="course-business-communication.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=85"
+                            alt="Sales and business development professionals"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">SALES & GROWTH</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon violet">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <h3>Sales & Business Development</h3>
+                        <p>
+                            Understand sales strategies, customer
+                            relationship management, lead generation
+                            and business growth techniques.
+                        </p>
+                        <div class="course-topics">
+                            <span>Sales Strategy</span>
+                            <span>CRM</span>
+                            <span>Lead Generation</span>
+                        </div>
+                        <a href="course-sales-business-development.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=85"
+                            alt="Warehouse and supply chain operations"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">OPERATIONS MANAGEMENT</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon orange">
+                            <i class="fa-solid fa-truck-fast"></i>
+                        </div>
+                        <h3>Supply Chain Management</h3>
+                        <p>
+                            Discover how businesses manage procurement,
+                            inventory, logistics and the movement
+                            of products across supply chains.
+                        </p>
+                        <div class="course-topics">
+                            <span>Logistics</span>
+                            <span>Inventory</span>
+                            <span>Operations</span>
+                        </div>
+                        <a href="course-supply-chain-management.html" class="course-explore-link">
+                            Explore Course
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="section technical-benefits-section">
+            <div class="section-heading">
+                <span class="section-kicker" style="color: #00b99c;">
+                    "YOUR BUSINESS LEARNING ADVANTAGE"
+                </span>
+
+                <h2>
+                    Learn with purpose.
+                    <span>Grow with confidence.</span>
+                </h2>
+                <p>
+                    Develop essential business knowledge and professional
+                    capabilities to understand challenges, make informed
+                    decisions and explore new opportunities.
+                </p>
+            </div>
+            <div class="technical-benefits-grid">
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon blue">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3>Business Knowledge</h3>
+                    <p>
+                        Understand essential business concepts, management
+                        principles and organizational practices.
+                    </p>
+                </article>
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon teal">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+                    <h3>Strategic Thinking</h3>
+                    <p>
+                        Develop analytical thinking and learn to evaluate
+                        business situations and make informed decisions.
+                    </p>
+                </article>
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon violet">
+                        <i class="fa-solid fa-people-group"></i>
+                    </div>
+                    <h3>Leadership & Teamwork</h3>
+                    <p>
+                        Strengthen communication, collaboration and
+                        leadership abilities for professional environments.
+                    </p>
+                </article>
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon orange">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                    <h3>Career Development</h3>
+                    <p>
+                        Build professional capabilities and prepare to
+                        explore opportunities across different business domains.
+                    </p>
+                </article>
+            </div>
+        </section>
+        <section class="technical-journey-section">
+            <div class="technical-journey-content">
+                <span class="section-kicker">
+                    YOUR BUSINESS JOURNEY STARTS HERE
+                </span>
+                <h2>
+                    Turn your ideas into
+                    <span>business opportunities.</span>
+                </h2>
+                <p>
+                    Whether you want to understand business fundamentals,
+                    develop management skills or explore entrepreneurship,
+                    choose a business learning path and take the next step
+                    towards achieving your professional goals.
+                </p>
+                <a href="register.html" class="btn-light">
+                    Start Your Business Journey
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="technical-journey-decoration">
+                <i class="fa-solid fa-briefcase"></i>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" id="contact">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="home.html" class="brand">
+                    <img src="images/Logo1.png"
+                    alt="E-BrainOlogy Logo"
+                    class="footer-logo">
+                </a>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="home.html">Home</a>
+                <a href="about1.html">About Us</a>
+                <a href="courses1.html">Courses</a>
+                <a href="certification.html">Certification</a>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <a href="placement3.html">Placement Assistance</a>
+                <a href="resources1.html">FAQs</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+            <div class="footer-column">
+                <h3>Connect With Us</h3>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="youtube" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="#" class="instagram" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+                <a href="mailto:info@ebrainology.com" class="footer-contact">
+                    <i class="fa-regular fa-envelope"></i>
+                    info@ebrainology.com
+                </a>
+                <a href="tel:+918100402401" class="footer-contact">
+                    <i class="fa-solid fa-phone"></i>
+                    +91 81004 02401
+                </a>
+            </div>
+            <div class="footer-column newsletter">
+                <h3>Subscribe to Our Newsletter</h3>
+                <p>Get the latest updates and offers</p>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Your Email Address"
+                        required
+                    >
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>
+                © 2026 E-BrainOlogy. All Rights Reserved.
+                &nbsp; | &nbsp;
+                Learn • Grow • Achieve
+            </div>
+            <div>
+                Made with <i class="fa-solid fa-heart heart"></i>
+                for a Better Tomorrow
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

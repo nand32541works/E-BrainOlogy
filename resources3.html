@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find answers to frequently asked questions about E-BrainOlogy courses, learning, certifications and career support.">
+    <title>FAQs | E-BrainOlogy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/resources.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="home.html" class="brand">
+        <img src="images/Logo.png" alt="E-BrainOlogy Logo" class="brand-logo">
+    </a>
+    <nav class="nav-links" id="navLinks">
+        <a href="home.html">Home</a>
+
+        <div class="nav-dropdown">
+            <a href="#about">About Us <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="about1.html">About E-BrainOlogy</a>
+                <a href="about2.html">Our Mission</a>
+                <a href="about3.html">Our Team</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <a href="#courses">Courses <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="courses1.html">Technical Courses</a>
+                <a href="courses2.html">Business Courses</a>
+                <a href="courses3.html">Professional Courses</a>
+            </div>
+        </div>
+
+        <a href="Certification.html">Certification</a>
+
+        <div class="nav-dropdown">
+            <a href="#placement">Placement <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="placement1.html">Careers Providing</a>
+                <a href="placement2.html">Career Support</a>
+                <a href="placement3.html">Placement Assistance</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <a href="#resources" class="active">Resources <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="resources1.html">Learning Materials</a>
+                <a href="resources2.html">Blogs</a>
+                <a href="resources3.html">FAQs</a>
+            </div>
+        </div>
+
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="search-button" aria-label="Search" onclick="openSearch()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <a href="register.html" class="get-started">
+            Get Started <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+<main>
+    <section class="resource-hero faq-hero" style="margin-top: -18px;">
+        <div class="resource-hero-content">
+            <span class="resource-eyebrow" style="border: 1px solid #00b99c; color: #0651b8;">
+                <i class="fa-solid fa-circle-question"></i>
+                HOW CAN WE HELP YOU?
+            </span>
+            <h1>
+                Questions?
+                <span>We've Got Answers.</span>
+            </h1>
+            <p>
+                Find answers to common questions about E-BrainOlogy,
+                our learning programmes, courses, certifications,
+                registration and career support.
+            </p>
+            <div class="resource-hero-buttons">
+                <a href="#faq-section" class="resource-primary-btn">
+                    Find Answers <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="contact.html" class="resource-outline-btn">
+                    Contact Support
+                </a>
+            </div>
+            <div class="resource-hero-points">
+                <span><i class="fa-solid fa-circle-check"></i> Quick Answers</span>
+                <span><i class="fa-solid fa-circle-check"></i> Course Information</span>
+                <span><i class="fa-solid fa-circle-check"></i> Learner Support</span>
+            </div>
+        </div>
+        <div class="resource-hero-visual">
+            <div class="resource-hero-image">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85"
+                     alt="Student using a laptop to learn">
+            </div>
+            <div class="resource-floating-card resource-float-one">
+                <i class="fa-solid fa-circle-question"></i>
+                <div>
+                    <strong>Helpful Answers</strong>
+                    <small>Find what you need</small>
+                </div>
+            </div>
+            <div class="resource-floating-card resource-float-two">
+                <i class="fa-solid fa-headset"></i>
+                <div>
+                    <strong>We're Here to Help</strong>
+                    <small>Contact our support team</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="resource-section faq-intro">
+        <div class="resource-section-heading">
+            <span class="resource-kicker">HELP & INFORMATION</span>
+            <h2>Let's find the <span>right answer.</span></h2>
+            <p style="color: black;">
+                Browse frequently asked questions or search for
+                the information you're looking for.
+            </p>
+        </div>
+        <div class="faq-help-grid">
+            <article class="faq-help-card" style="border: 1px solid #00b99c;">
+                <div class="faq-help-icon course-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <div class="faq-help-content">
+                    <h3>Course Information</h3>
+                    <p style="color: black;">
+                        Understand our courses, learning programmes
+                        and available domains.
+                    </p>
+                </div>
+                <span class="faq-help-number" style="color: rgba(0, 0, 255, 0.486);">01</span>
+            </article>
+            <article class="faq-help-card" style="border: 1px solid #00b99c;">
+                <div class="faq-help-icon registration-icon">
+                    <i class="fa-solid fa-user-plus"></i>
+                </div>
+                <div class="faq-help-content">
+                    <h3>Registration</h3>
+                    <p style="color: black;">
+                        Get information about registration
+                        and learner onboarding.
+                    </p>
+                </div>
+                <span class="faq-help-number" style="color: rgba(0, 0, 255, 0.486);">02</span>
+            </article>
+            <article class="faq-help-card" style="border: 1px solid #00b99c;">
+                <div class="faq-help-icon certification-icon">
+                    <i class="fa-solid fa-certificate"></i>
+                </div>
+                <div class="faq-help-content">
+                    <h3>Certifications</h3>
+                    <p style="color: black;">
+                        Learn about certificates and
+                        programme completion.
+                    </p>
+                </div>
+                <span class="faq-help-number" style="color: rgba(0, 0, 255, 0.486);">03</span>
+            </article>
+            <article class="faq-help-card" style="border: 1px solid #00b99c;">
+                <div class="faq-help-icon career-icon">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <div class="faq-help-content">
+                    <h3>Career Support</h3>
+                    <p style="color: black;">
+                        Find out more about career guidance
+                        and placement assistance.
+                    </p>
+                </div>
+                <span class="faq-help-number" style="color: rgba(0, 0, 255, 0.486);">04</span>
+            </article>
+        </div>
+    </section>
+
+    <section class="resource-section faq-main" id="faq-section">
+        <div class="resource-section-heading">
+            <span class="resource-kicker">FREQUENTLY ASKED QUESTIONS</span>
+            <h2>Everything you need to <span>know.</span></h2>
+            <p style="color: black;">Choose a category or search for your question below.</p>
+        </div>
+        <div class="faq-list" id="faqList">
+            <article class="faq-item" data-category="general" data-title="what is e brainology" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-building"></i></span>
+                        <span>What is E-BrainOlogy?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            E-BrainOlogy is a learning platform focused on
+                            helping learners develop knowledge, practical
+                            skills and professional capabilities through
+                            courses, learning programmes and career-related support.
+                        </p>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="general" data-title="who can join e brainology" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-users"></i></span>
+                        <span>Who can join E-BrainOlogy programmes?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Students, graduates and learners interested in
+                            developing their skills can explore our programmes.
+                            Eligibility requirements may vary depending
+                            on the course or programme.
+                        </p>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="general" data-title="how can i contact e brainology" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-envelope"></i></span>
+                        <span>How can I contact E-BrainOlogy?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            You can contact our team through the Contact Us
+                            page, email or the phone number listed on our website.
+                        </p>
+                        <a href="contact.html">Visit Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="courses" data-title="what courses are available" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-book"></i></span>
+                        <span>What courses are available?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            E-BrainOlogy offers learning opportunities
+                            across technical, business and professional
+                            domains. Visit our Courses section to explore
+                            available programmes.
+                        </p>
+                        <a href="courses1.html">Explore Courses <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="courses" data-title="are courses suitable for beginners" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <span>Are courses suitable for beginners?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Course suitability depends on the programme.
+                            Some courses may be designed for beginners,
+                            while others may require prior knowledge.
+                            Check individual course details before enrolling.
+                        </p>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="courses" data-title="how do i choose the right course" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-compass"></i></span>
+                        <span>How do I choose the right course?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Consider your career interests, current skills,
+                            learning goals and the course curriculum.
+                            You can also contact our team for guidance.
+                        </p>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="registration" data-title="how do i register" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-user-plus"></i></span>
+                        <span>How do I register for a programme?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Visit the registration page and follow
+                            the registration instructions for the
+                            programme you are interested in.
+                        </p>
+                        <a href="register.html">Register Now <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="registration" data-title="what information needed registration" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-file-lines"></i></span>
+                        <span>What information is required during registration?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Registration details may include your name,
+                            contact information, educational background
+                            and programme-related information.
+                            The exact requirements will be displayed
+                            during registration.
+                        </p>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="certification" data-title="will i receive a certificate" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-certificate"></i></span>
+                        <span>Will I receive a certificate?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Certificate availability and requirements
+                            depend on the programme. Please review
+                            the course or programme details for
+                            applicable certification information.
+                        </p>
+                        <a href="Certification.html">Certification Information <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="certification" data-title="how do i complete programme" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-check-circle"></i></span>
+                        <span>How do I complete a programme successfully?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Follow the programme guidelines, participate
+                            in learning activities, complete the required
+                            assignments and fulfil the applicable
+                            programme completion criteria.
+                        </p>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="career" data-title="does e brainology provide placement assistance" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-briefcase"></i></span>
+                        <span>Does E-BrainOlogy provide placement assistance?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Career support and placement assistance may
+                            be available depending on the programme
+                            and applicable terms. Contact our team
+                            for current details.
+                        </p>
+                        <a href="placement3.html">Placement Assistance <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="career" data-title="does placement assistance guarantee job" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-handshake"></i></span>
+                        <span>Does placement assistance guarantee a job?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            No. Career support is intended to help
+                            learners prepare and explore opportunities.
+                            Employment decisions depend on individual
+                            eligibility, skills, selection performance
+                            and employer requirements.
+                        </p>
+                    </div>
+                </details>
+            </article>
+            <article class="faq-item" data-category="career" data-title="will i receive interview preparation" style="border: 1px solid #00b99c;">
+                <details>
+                    <summary>
+                        <span class="faq-question-icon"><i class="fa-solid fa-comments"></i></span>
+                        <span>Will I receive interview preparation?</span>
+                        <i class="fa-solid fa-plus faq-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Interview preparation or career guidance
+                            may be included in certain programmes.
+                            Contact our team to understand the
+                            services available for your programme.
+                        </p>
+                    </div>
+                </details>
+            </article>
+        </div>
+        <div class="resource-empty-state" id="faqEmpty">
+            <i class="fa-solid fa-circle-question"></i>
+            <h3>No questions found</h3>
+            <p>Try a different search or choose another category.</p>
+        </div>
+    </section>
+</main>
+
+<section class="placement-cta" style="margin-top: 80px;">
+    <div>
+        <span style="color: rgb(0, 212, 212);">STILL HAVE QUESTIONS?</span>
+        <h2>We're here to <span>help you.</span></h2>
+        <p>
+            Didn't find the answer you were looking for?
+            Get in touch with our team and we'll help you
+            find the information you need.
+        </p>
+    </div>
+    <a href="contact.html" class="resource-primary-btn">
+        Contact Our Team <i class="fa-solid fa-arrow-right"></i>
+    </a>
+</section>
+
+<footer class="footer" id="contact">
+    <div class="footer-main">
+        <div class="footer-brand">
+            <a href="home.html" class="brand">
+                <img src="images/Logo1.png" alt="E-BrainOlogy Logo" class="footer-logo">
+            </a>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="home.html">Home</a>
+            <a href="about1.html">About Us</a>
+            <a href="courses1.html">Courses</a>
+            <a href="Certification.html">Certification</a>
+        </div>
+        <div class="footer-column">
+            <h3>Support</h3>
+            <a href="placement3.html">Placement Assistance</a>
+            <a href="resources1.html">FAQs</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </div>
+        <div class="footer-column">
+            <h3>Connect With Us</h3>
+            <div class="footer-social">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="mailto:info@ebrainology.com" class="footer-contact">
+                <i class="fa-regular fa-envelope"></i> info@ebrainology.com
+            </a>
+            <a href="tel:+918100402401" class="footer-contact">
+                <i class="fa-solid fa-phone"></i> +91 81004 02401
+            </a>
+        </div>
+        <div class="footer-column newsletter">
+            <h3>Subscribe to Our Newsletter</h3>
+            <p>Get the latest updates and offers</p>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" id="newsletterEmail" placeholder="Your Email Address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div>© 2026 E-BrainOlogy. All Rights Reserved. | Learn • Grow • Achieve</div>
+        <div>Made with <i class="fa-solid fa-heart heart"></i> for a Better Tomorrow</div>
+    </div>
+</footer>
+<script src="script.js"></script>
+<script src="resources.js"></script>
+</body>
+</html>

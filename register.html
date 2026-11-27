@@ -1,0 +1,1258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join E-BrainOlogy. Student, instructor and company employee login and registration portal.">
+    <title>Register & Login | E-BrainOlogy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background: #f5f8fc;
+            color: #17243a;
+        }
+
+        .register-page {
+            min-height: 100vh;
+            padding: 45px 6%;
+            background:
+                radial-gradient(circle at 5% 10%, rgba(21, 197, 190, 0.12), transparent 28%),
+                radial-gradient(circle at 95% 90%, rgba(99, 102, 241, 0.12), transparent 30%),
+                #f5f8fc;
+        }
+
+        .register-topbar {
+            max-width: 1250px;
+            margin: 0 auto 35px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .register-brand img {
+            width: 190px;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .back-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            text-decoration: none;
+            color: #34445b;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .back-home:hover {
+            color: #08a9ad;
+            transform: translateX(-3px);
+        }
+
+        .register-container {
+            max-width: 1250px;
+            min-height: 700px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            background: #ffffff;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 65px rgba(25, 45, 75, 0.10);
+        }
+
+        .register-info {
+            position: relative;
+            padding: 65px 48px;
+            color: #ffffff;
+            background: linear-gradient(145deg, #073b56, #087f91 65%, #12b8ae);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .register-info::before,
+        .register-info::after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.07);
+        }
+
+        .register-info::before {
+            width: 330px;
+            height: 330px;
+            top: -120px;
+            right: -140px;
+        }
+
+        .register-info::after {
+            width: 250px;
+            height: 250px;
+            bottom: -100px;
+            left: -100px;
+        }
+
+        .info-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .info-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 16px;
+            border: 1px solid rgba(255,255,255,0.25);
+            border-radius: 30px;
+            background: rgba(255,255,255,0.10);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            margin-bottom: 25px;
+        }
+
+        .register-info h1 {
+            font-size: clamp(30px, 3.2vw, 43px);
+            line-height: 1.3;
+            margin: 0 0 20px;
+            font-weight: 800;
+        }
+
+        .register-info h1 span {
+            color: #7ff3e7;
+        }
+
+        .register-info > .info-content > p {
+            color: rgba(255,255,255,0.82);
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 35px;
+        }
+
+        .info-benefits {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .info-benefit {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .benefit-icon {
+            width: 43px;
+            height: 43px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: rgba(255,255,255,0.15);
+            color: #83fff0;
+            font-size: 17px;
+        }
+
+        .info-benefit strong {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 3px;
+        }
+
+        .info-benefit small {
+            color: rgba(255,255,255,0.70);
+            font-size: 11px;
+        }
+
+        .info-bottom {
+            margin-top: 45px;
+            padding-top: 23px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            color: rgba(255,255,255,0.72);
+            font-size: 11px;
+        }
+
+        .register-form-panel {
+            padding: 48px 50px;
+            background: #ffffff;
+        }
+
+        .form-heading {
+            margin-bottom: 27px;
+        }
+
+        .form-heading .small-heading {
+            color: #0aa9a9;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .form-heading h2 {
+            color: #17243a;
+            font-size: 27px;
+            margin: 9px 0;
+            font-weight: 800;
+        }
+
+        .form-heading p {
+            color: #8490a1;
+            font-size: 12px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .register-tabs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 9px;
+            padding: 7px;
+            background: #f2f6fa;
+            border-radius: 14px;
+            margin-bottom: 30px;
+        }
+
+        .register-tab {
+            border: none;
+            outline: none;
+            background: transparent;
+            padding: 12px 8px;
+            border-radius: 10px;
+            color: #65748a;
+            font-family: inherit;
+            font-size: 11px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .register-tab i {
+            margin-right: 6px;
+        }
+
+        .register-tab:hover {
+            color: #079da4;
+            background: #ffffff;
+        }
+
+        .register-tab.active {
+            background: linear-gradient(135deg, #078c9c, #13bdb1);
+            color: #ffffff;
+            box-shadow: 0 5px 14px rgba(8, 160, 165, 0.22);
+        }
+
+        .register-tab.company-tab {
+            grid-column: 1 / -1;
+        }
+
+        .form-slide {
+            display: none;
+            animation: slideIn 0.4s ease;
+        }
+
+        .form-slide.active {
+            display: block;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .form-slide h3 {
+            font-size: 19px;
+            color: #1b2b42;
+            margin: 0 0 7px;
+        }
+
+        .form-slide .slide-description {
+            color: #8a96a6;
+            font-size: 11px;
+            margin: 0 0 22px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 17px;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            display: block;
+            color: #35445a;
+            font-size: 11px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .input-wrapper > i {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #a0aaba;
+            font-size: 13px;
+            pointer-events: none;
+        }
+
+        .input-wrapper input,
+        .input-wrapper select {
+            width: 100%;
+            height: 47px;
+            padding: 0 14px 0 40px;
+            border: 1px solid #e4eaf1;
+            border-radius: 10px;
+            outline: none;
+            background: #fbfcfe;
+            color: #27364b;
+            font-family: inherit;
+            font-size: 11px;
+            transition: 0.3s;
+        }
+
+        .input-wrapper input:focus,
+        .input-wrapper select:focus {
+            border-color: #10aaa9;
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(16,170,169,0.09);
+        }
+
+        .input-wrapper input::placeholder {
+            color: #aab4c1;
+        }
+
+        .input-wrapper select {
+            appearance: none;
+            cursor: pointer;
+        }
+
+        .password-toggle {
+            position: absolute;
+            right: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: none;
+            background: transparent;
+            color: #8996a8;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .password-input {
+            padding-right: 42px !important;
+        }
+
+        .form-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin: 5px 0 20px;
+            font-size: 10px;
+        }
+
+        .remember-option {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            color: #78869a;
+        }
+
+        .remember-option input {
+            accent-color: #0ba7a8;
+        }
+
+        .form-options a,
+        .form-footer a {
+            color: #079da4;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .form-options a:hover,
+        .form-footer a:hover {
+            text-decoration: underline;
+        }
+
+        .terms-option {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            color: #7c899b;
+            font-size: 10px;
+            line-height: 1.7;
+            margin: 4px 0 19px;
+        }
+
+        .terms-option input {
+            margin-top: 3px;
+            accent-color: #0ba7a8;
+        }
+
+        .submit-button {
+            width: 100%;
+            min-height: 49px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #078d9d, #13bdb1);
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 7px 18px rgba(8, 160, 165, 0.19);
+        }
+
+        .submit-button i {
+            margin-left: 8px;
+        }
+
+        .submit-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 22px rgba(8, 160, 165, 0.28);
+        }
+
+        .form-footer {
+            text-align: center;
+            color: #8995a5;
+            font-size: 10px;
+            margin-top: 19px;
+        }
+
+        .form-notice {
+            display: none;
+            padding: 11px 13px;
+            margin-top: 14px;
+            border-radius: 8px;
+            background: #fff7e8;
+            color: #94621a;
+            font-size: 11px;
+            line-height: 1.6;
+        }
+
+        .form-notice.show {
+            display: block;
+        }
+
+        @media (max-width: 1050px) {
+            .register-page {
+                padding: 30px 4%;
+            }
+            .register-container {
+                grid-template-columns: 0.8fr 1.2fr;
+            }
+            .register-info {
+                padding: 45px 30px;
+            }
+            .register-form-panel {
+                padding: 40px 30px;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .register-container {
+                grid-template-columns: 1fr;
+            }
+            .register-info {
+                padding: 40px 35px;
+            }
+            .register-info h1 {
+                font-size: 32px;
+            }
+            .info-benefits {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .info-bottom {
+                margin-top: 28px;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .register-page {
+                padding: 20px 13px;
+            }
+            .register-topbar {
+                margin-bottom: 22px;
+            }
+            .register-brand img {
+                width: 145px;
+            }
+            .back-home {
+                font-size: 11px;
+            }
+            .register-info {
+                padding: 32px 23px;
+            }
+            .register-info h1 {
+                font-size: 28px;
+            }
+            .info-benefits {
+                grid-template-columns: 1fr;
+            }
+            .register-form-panel {
+                padding: 30px 20px;
+            }
+            .form-heading h2 {
+                font-size: 23px;
+            }
+            .register-tab {
+                font-size: 10px;
+                padding: 11px 5px;
+            }
+            .form-grid {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+            .form-group.full-width {
+                grid-column: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="register-page">
+        <div class="register-topbar">
+            <a href="home.html" class="register-brand">
+                <img src="images/Logo.png" alt="E-BrainOlogy Logo">
+            </a>
+            <a href="home.html" class="back-home">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Home
+            </a>
+        </div>
+        <section class="register-container">
+            <div class="register-info">
+                <div class="info-content">
+                    <div class="info-tag">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        YOUR FUTURE STARTS HERE
+                    </div>
+                    <h1>
+                        Learn Today.
+                        <span>Lead Tomorrow.</span>
+                    </h1>
+                    <p>
+                        Welcome to E-BrainOlogy. Create your account,
+                        access learning opportunities, share your expertise
+                        and connect with a growing professional community.
+                    </p>
+                    <div class="info-benefits">
+                        <div class="info-benefit">
+                            <div class="benefit-icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <div>
+                                <strong>Learn Without Limits</strong>
+                                <small>Explore structured learning opportunities.</small>
+                            </div>
+                        </div>
+                        <div class="info-benefit">
+                            <div class="benefit-icon">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <div>
+                                <strong>Build Practical Skills</strong>
+                                <small>Develop knowledge through practical learning.</small>
+                            </div>
+                        </div>
+                        <div class="info-benefit">
+                            <div class="benefit-icon">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+                            <div>
+                                <strong>Connect With Professionals</strong>
+                                <small>Build meaningful academic and professional connections.</small>
+                            </div>
+                        </div>
+                        <div class="info-benefit">
+                            <div class="benefit-icon">
+                                <i class="fa-solid fa-rocket"></i>
+                            </div>
+                            <div>
+                                <strong>Grow Your Career</strong>
+                                <small>Take the next step towards your goals.</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="info-bottom">
+                        © 2026 E-BrainOlogy. Learn • Grow • Achieve.
+                    </div>
+                </div>
+            </div>
+            <div class="register-form-panel">
+                <div class="form-heading">
+                    <span class="small-heading">
+                        E-BRAINOLOGY ACCOUNT PORTAL
+                    </span>
+                    <h2>Welcome to Your Learning Space</h2>
+                    <p>
+                        Select your account type below to log in
+                        or create your account.
+                    </p>
+                </div>
+                <div class="register-tabs" style="border: 1px solid #00b99c;">
+                    <button class="register-tab active"
+                            type="button"
+                            data-slide="student-login" style="border: 1px solid #00b99c;">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        Student Login
+                    </button>
+                    <button class="register-tab"
+                            type="button"
+                            data-slide="student-register" style="border: 1px solid #00b99c;">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Student Register
+                    </button>
+                    <button class="register-tab"
+                            type="button"
+                            data-slide="instructor-login" style="border: 1px solid #00b99c;">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                        Instructor Login
+                    </button>
+                    <button class="register-tab"
+                            type="button"
+                            data-slide="instructor-register" style="border: 1px solid #00b99c;">
+                        <i class="fa-solid fa-person-chalkboard"></i>
+                        Instructor Registration
+                    </button>
+                </div>
+                <div class="form-slide active" id="student-login">
+                    <h3>Student Login</h3>
+                    <p class="slide-description">
+                        Welcome back! Log in to continue your learning journey.
+                    </p>
+                    <form class="portal-form">
+                        <div class="form-group">
+                            <label for="studentLoginEmail">Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email"
+                                       id="studentLoginEmail"
+                                       placeholder="Enter your registered email"
+                                       required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="studentLoginPassword">Password</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password"
+                                       id="studentLoginPassword"
+                                       class="password-input"
+                                       placeholder="Enter your password"
+                                       required>
+                                <button type="button"
+                                        class="password-toggle"
+                                        aria-label="Show password">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="form-options">
+                            <label class="remember-option">
+                                <input type="checkbox">
+                                Remember me
+                            </label>
+                            <a href="forgot-password.html">
+                                Forgot Password?
+                            </a>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            Login to Student Account
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <div class="form-notice"></div>
+                        <div class="form-footer">
+                            New to E-BrainOlogy?
+                            <a href="#" data-open-slide="student-register">
+                                Create Student Account
+                            </a>
+                        </div>
+                    </form>
+                </div>
+                <div class="form-slide" id="student-register">
+                    <h3>Create Student Account</h3>
+                    <p class="slide-description">
+                        Register as a student and begin your learning journey.
+                    </p>
+                    <form class="portal-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="studentFirstName">First Name</label>
+
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user"></i>
+                                    <input type="text"
+                                           id="studentFirstName"
+                                           placeholder="First name"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="studentLastName">Last Name</label>
+
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user"></i>
+                                    <input type="text"
+                                           id="studentLastName"
+                                           placeholder="Last name"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="studentRegisterEmail">Email Address</label>
+
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-envelope"></i>
+                                    <input type="email"
+                                           id="studentRegisterEmail"
+                                           placeholder="Enter your email address"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="studentPhone">Mobile Number</label>
+
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input type="tel"
+                                           id="studentPhone"
+                                           placeholder="Mobile number"
+                                           pattern="[0-9]{10}"
+                                           maxlength="10"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="studentEducation">Education Level</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                    <select id="studentEducation" required>
+                                        <option value="">Select education</option>
+                                        <option>High School</option>
+                                        <option>Diploma</option>
+                                        <option>Undergraduate</option>
+                                        <option>Postgraduate</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="studentCollege">College / University</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                    <input type="text"
+                                           id="studentCollege"
+                                           placeholder="Enter your college or university">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="studentPassword">Create Password</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-lock"></i>
+                                    <input type="password"
+                                           id="studentPassword"
+                                           class="password-input"
+                                           placeholder="Create password"
+                                           minlength="8"
+                                           required>
+                                    <button type="button"
+                                            class="password-toggle"
+                                            aria-label="Show password">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="studentConfirmPassword">Confirm Password</label>
+
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-lock"></i>
+                                    <input type="password"
+                                           id="studentConfirmPassword"
+                                           placeholder="Confirm password"
+                                           minlength="8"
+                                           required>
+                                </div>
+                            </div>
+                        </div>
+                        <label class="terms-option">
+                            <input type="checkbox" required>
+                            <span>
+                                I agree to the
+                                <a href="privacy.html" target="_blank">Privacy Policy</a>
+                                and the terms of using E-BrainOlogy.
+                            </span>
+                        </label>
+                        <button type="submit" class="submit-button">
+                            Create Student Account
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <div class="form-notice"></div>
+                        <div class="form-footer">
+                            Already registered?
+                            <a href="#" data-open-slide="student-login">
+                                Student Login
+                            </a>
+                        </div>
+                    </form>
+                </div>
+                <div class="form-slide" id="instructor-login">
+                    <h3>Instructor Login</h3>
+                    <p class="slide-description">
+                        Access your instructor account and learning workspace.
+                    </p>
+                    <form class="portal-form">
+                        <div class="form-group">
+                            <label for="instructorLoginEmail">Instructor Email</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email"
+                                       id="instructorLoginEmail"
+                                       placeholder="Enter instructor email"
+                                       required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="instructorLoginPassword">Password</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password"
+                                       id="instructorLoginPassword"
+                                       class="password-input"
+                                       placeholder="Enter your password"
+                                       required>
+                                <button type="button"
+                                        class="password-toggle"
+                                        aria-label="Show password">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="form-options">
+                            <label class="remember-option">
+                                <input type="checkbox">
+                                Remember me
+                            </label>
+                            <a href="forgot-password.html">
+                                Forgot Password?
+                            </a>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            Login to Instructor Account
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <div class="form-notice"></div>
+                        <div class="form-footer">
+                            Want to join as an instructor?
+                            <a href="#" data-open-slide="instructor-register">
+                                Register Here
+                            </a>
+                        </div>
+                    </form>
+                </div>
+                <div class="form-slide" id="instructor-register">
+                    <h3>Instructor Registration</h3>
+                    <p class="slide-description">
+                        Share your knowledge and become part of our instructor community.
+                    </p>
+                    <form class="portal-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="instructorFirstName">First Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user"></i>
+                                    <input type="text"
+                                           id="instructorFirstName"
+                                           placeholder="First name"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="instructorLastName">Last Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user"></i>
+                                    <input type="text"
+                                           id="instructorLastName"
+                                           placeholder="Last name"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="instructorEmail">Professional Email</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-envelope"></i>
+                                    <input type="email"
+                                           id="instructorEmail"
+                                           placeholder="Enter professional email"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="instructorPhone">Mobile Number</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input type="tel"
+                                           id="instructorPhone"
+                                           placeholder="Mobile number"
+                                           pattern="[0-9]{10}"
+                                           maxlength="10"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="instructorQualification">Qualification</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                    <select id="instructorQualification" required>
+                                        <option value="">Select qualification</option>
+                                        <option>Diploma</option>
+                                        <option>Bachelor's Degree</option>
+                                        <option>Master's Degree</option>
+                                        <option>PhD</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="instructorExpertise">Area of Expertise</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-book"></i>
+                                    <select id="instructorExpertise" required>
+                                        <option value="">Select expertise</option>
+                                        <option>Technology & Programming</option>
+                                        <option>Data Science & Analytics</option>
+                                        <option>Artificial Intelligence</option>
+                                        <option>Business & Management</option>
+                                        <option>Digital Marketing</option>
+                                        <option>Finance & Accounting</option>
+                                        <option>Professional Development</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="instructorExperience">Experience</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                    <select id="instructorExperience" required>
+                                        <option value="">Select experience</option>
+                                        <option>Fresher</option>
+                                        <option>1–2 Years</option>
+                                        <option>3–5 Years</option>
+                                        <option>6–10 Years</option>
+                                        <option>10+ Years</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="instructorLinkedIn">LinkedIn Profile (Optional)</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                    <input type="url"
+                                           id="instructorLinkedIn"
+                                           placeholder="https://linkedin.com/in/your-profile">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="instructorPassword">Create Password</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-lock"></i>
+                                    <input type="password"
+                                           id="instructorPassword"
+                                           class="password-input"
+                                           placeholder="Create password"
+                                           minlength="8"
+                                           required>
+                                    <button type="button"
+                                            class="password-toggle"
+                                            aria-label="Show password">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="instructorConfirmPassword">Confirm Password</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-lock"></i>
+                                    <input type="password"
+                                           id="instructorConfirmPassword"
+                                           placeholder="Confirm password"
+                                           minlength="8"
+                                           required>
+                                </div>
+                            </div>
+                        </div>
+                        <label class="terms-option">
+                            <input type="checkbox" required>
+                            <span>
+                                I agree to the
+                                <a href="privacy.html" target="_blank">Privacy Policy</a>
+                                and instructor registration terms.
+                            </span>
+                        </label>
+                        <button type="submit" class="submit-button">
+                            Submit Instructor Registration
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <div class="form-notice"></div>
+                        <div class="form-footer">
+                            Already have an instructor account?
+                            <a href="#" data-open-slide="instructor-login">
+                                Login Here
+                            </a>
+                        </div>
+                    </form>
+                </div>
+                <div class="form-slide" id="company-register">
+                    <h3>Company Employee Registration</h3>
+                    <p class="slide-description">
+                        Register your professional account using your company details.
+                    </p>
+                    <form class="portal-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="employeeFirstName">First Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user"></i>
+                                    <input type="text"
+                                           id="employeeFirstName"
+                                           placeholder="First name"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="employeeLastName">Last Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user"></i>
+                                    <input type="text"
+                                           id="employeeLastName"
+                                           placeholder="Last name"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="employeeEmail">Official Company Email</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-envelope"></i>
+                                    <input type="email"
+                                           id="employeeEmail"
+                                           placeholder="Enter official company email"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="employeePhone">Mobile Number</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input type="tel"
+                                           id="employeePhone"
+                                           placeholder="Mobile number"
+                                           pattern="[0-9]{10}"
+                                           maxlength="10"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="employeeCompany">Company Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-building"></i>
+                                    <input type="text"
+                                           id="employeeCompany"
+                                           placeholder="Enter company name"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="employeeDesignation">Job Designation</label>
+
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-id-badge"></i>
+                                    <input type="text"
+                                           id="employeeDesignation"
+                                           placeholder="Your designation"
+                                           required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="employeeDepartment">Department</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-sitemap"></i>
+                                    <select id="employeeDepartment" required>
+                                        <option value="">Select department</option>
+                                        <option>Human Resources</option>
+                                        <option>Information Technology</option>
+                                        <option>Engineering</option>
+                                        <option>Finance & Accounting</option>
+                                        <option>Sales & Marketing</option>
+                                        <option>Operations</option>
+                                        <option>Administration</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="employeePassword">Create Password</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-lock"></i>
+                                    <input type="password"
+                                           id="employeePassword"
+                                           class="password-input"
+                                           placeholder="Create password"
+                                           minlength="8"
+                                           required>
+                                    <button type="button"
+                                            class="password-toggle"
+                                            aria-label="Show password">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="employeeConfirmPassword">Confirm Password</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-lock"></i>
+                                    <input type="password"
+                                           id="employeeConfirmPassword"
+                                           placeholder="Confirm password"
+                                           minlength="8"
+                                           required>
+                                </div>
+                            </div>
+                        </div>
+                        <label class="terms-option">
+                            <input type="checkbox" required>
+                            <span>
+                                I confirm that the information provided is accurate
+                                and agree to the
+                                <a href="privacy.html" target="_blank">Privacy Policy</a>.
+                            </span>
+                        </label>
+                        <button type="submit" class="submit-button">
+                            Register Company Employee
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <div class="form-notice"></div>
+
+                        <div class="form-footer">
+                            Need assistance?
+                            <a href="contact.html">Contact E-BrainOlogy</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        const tabs = document.querySelectorAll(".register-tab");
+        const slides = document.querySelectorAll(".form-slide");
+        function showSlide(slideId) {
+            tabs.forEach(tab => {
+                tab.classList.toggle(
+                    "active",
+                    tab.dataset.slide === slideId
+                );
+            });
+
+            slides.forEach(slide => {
+                slide.classList.toggle(
+                    "active",
+                    slide.id === slideId
+                );
+            });
+        }
+
+        tabs.forEach(tab => {
+            tab.addEventListener("click", () => {
+                showSlide(tab.dataset.slide);
+            });
+        });
+
+        document.querySelectorAll("[data-open-slide]").forEach(link => {
+            link.addEventListener("click", event => {
+                event.preventDefault();
+                showSlide(link.dataset.openSlide);
+            });
+        });
+
+        document.querySelectorAll(".password-toggle").forEach(button => {
+            button.addEventListener("click", () => {
+                const input = button.parentElement.querySelector("input");
+                const icon = button.querySelector("i");
+                if (input.type === "password") {
+                    input.type = "text";
+                    icon.classList.remove("fa-eye");
+                    icon.classList.add("fa-eye-slash");
+                } 
+                else {
+                    input.type = "password";
+                    icon.classList.remove("fa-eye-slash");
+                    icon.classList.add("fa-eye");
+                }
+            });
+        });
+
+        document.querySelectorAll(".portal-form").forEach(form => {
+            form.addEventListener("submit", event => {
+                event.preventDefault();
+                const notice = form.querySelector(".form-notice");
+                notice.classList.remove("show");
+                const password = form.querySelector(
+                    'input[id$="Password"]:not([id$="ConfirmPassword"])'
+                );
+                const confirmPassword = form.querySelector(
+                    'input[id$="ConfirmPassword"]'
+                );
+                if (password && confirmPassword &&
+                    password.value !== confirmPassword.value) {
+                    notice.textContent =
+                        "Your passwords do not match. Please check and try again.";
+                    notice.classList.add("show");
+                    confirmPassword.focus();
+                    return;
+                }
+                notice.textContent =
+                    "Your form has passed basic frontend validation. Account creation and login will work after backend integration.";
+                notice.classList.add("show");
+            });
+        });
+    </script>
+</body>
+</html>

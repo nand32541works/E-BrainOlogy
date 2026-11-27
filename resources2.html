@@ -1,0 +1,419 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore educational blogs, technology insights, career guidance and professional development articles from E-BrainOlogy.">
+    <title>Blogs & Insights | E-BrainOlogy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/resources.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="home.html" class="brand">
+        <img src="images/Logo.png" alt="E-BrainOlogy Logo" class="brand-logo">
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="home.html">Home</a>
+
+        <div class="nav-dropdown">
+            <a href="#about">About Us <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="about1.html">About E-BrainOlogy</a>
+                <a href="about2.html">Our Mission</a>
+                <a href="about3.html">Our Team</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <a href="#courses">Courses <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="courses1.html">Technical Courses</a>
+                <a href="courses2.html">Business Courses</a>
+                <a href="courses3.html">Professional Courses</a>
+            </div>
+        </div>
+
+        <a href="Certification.html">Certification</a>
+
+        <div class="nav-dropdown">
+            <a href="#placement">Placement <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="placement1.html">Careers Providing</a>
+                <a href="placement2.html">Career Support</a>
+                <a href="placement3.html">Placement Assistance</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <a href="#resources" class="active">Resources <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="resources1.html">Learning Materials</a>
+                <a href="resources2.html">Blogs</a>
+                <a href="resources3.html">FAQs</a>
+            </div>
+        </div>
+
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="search-button" aria-label="Search" onclick="openSearch()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <a href="register.html" class="get-started">
+            Get Started <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+<main>
+    <section class="resource-hero blog-hero" style="margin-top: -18px;">
+        <div class="resource-hero-content">
+            <span class="resource-eyebrow" style="border: 1px solid #00b99c; color: #0651b8;">
+                <i class="fa-solid fa-pen-nib"></i>
+                IDEAS • KNOWLEDGE • INSPIRATION
+            </span>
+            <h1>
+                Discover Ideas.
+                <span>Expand Your Mind.</span>
+            </h1>
+            <p>
+                Explore insightful articles about technology, education,
+                career development, business and the skills that help
+                you prepare for tomorrow.
+            </p>
+            <div class="resource-hero-buttons">
+                <a href="#blog-library" class="resource-primary-btn">
+                    Explore Blogs <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="resources1.html" class="resource-outline-btn">
+                    Learning Materials
+                </a>
+            </div>
+            <div class="resource-hero-points">
+                <span><i class="fa-solid fa-circle-check"></i> Career Insights</span>
+                <span><i class="fa-solid fa-circle-check"></i> Learning & Technology</span>
+                <span><i class="fa-solid fa-circle-check"></i> Professional Growth</span>
+            </div>
+        </div>
+        <div class="resource-hero-visual">
+            <div class="resource-hero-image">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=85"
+                     alt="Notebook and writing tools for creating ideas">
+            </div>
+            <div class="resource-floating-card resource-float-one">
+                <i class="fa-solid fa-pen-to-square"></i>
+                <div>
+                    <strong>Fresh Perspectives</strong>
+                    <small>Ideas worth exploring</small>
+                </div>
+            </div>
+            <div class="resource-floating-card resource-float-two">
+                <i class="fa-solid fa-brain"></i>
+                <div>
+                    <strong>Knowledge That Matters</strong>
+                    <small>Learn something valuable</small>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="resource-section resource-intro">
+        <div class="resource-section-heading">
+            <span class="resource-kicker">THE E-BRAINOLOGY BLOG</span>
+            <h2>Insights for your <span>next step.</span></h2>
+            <p>
+                Read practical insights, discover new perspectives and
+                stay informed about topics that matter to your learning
+                and professional journey.
+            </p>
+        </div>
+        <div class="blog-category-grid">
+            <article style="border: 1px solid #00b99c;">
+                <div class="blog-category-icon blue">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <h3>Technology</h3>
+                <p>Explore emerging technologies, programming and innovation.</p>
+            </article>
+            <article style="border: 1px solid #00b99c;">
+                <div class="blog-category-icon teal">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <h3>Education</h3>
+                <p>Discover learning strategies, study approaches and skills.</p>
+            </article>
+            <article style="border: 1px solid #00b99c;">
+                <div class="blog-category-icon violet">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <h3>Career</h3>
+                <p>Build career awareness and prepare for opportunities.</p>
+            </article>
+            <article style="border: 1px solid #00b99c;">
+                <div class="blog-category-icon orange">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3>Business</h3>
+                <p>Learn about management, communication and business growth.</p>
+            </article>
+        </div>
+    </section>
+    <section class="resource-section featured-blog-section" style="margin-top: -80px;">
+        <div class="resource-section-heading">
+            <span class="resource-kicker">EDITOR'S FEATURE</span>
+            <h2>Featured <span>article.</span></h2>
+        </div>
+        <article class="featured-blog" style="border: 1px solid #00b99c;">
+            <div class="featured-blog-image">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=85"
+                     alt="Students collaborating and learning together">
+            </div>
+            <div class="featured-blog-content">
+                <span class="blog-tag">LEARNING & CAREER</span>
+                <h2>Building Skills for the Future: Why Continuous Learning Matters</h2>
+                <p>
+                    The world of work continues to evolve. Discover why
+                    developing new skills, learning consistently and
+                    staying curious can help you prepare for future
+                    opportunities.
+                </p>
+                <div class="blog-author">
+                    <div class="blog-author-icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div>
+                        <strong>E-BrainOlogy Team</strong>
+                        <small>Learning & Career Insights</small>
+                    </div>
+                </div>
+                <a href="#blog-library" class="resource-primary-btn">
+                    Explore Articles <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </article>
+    </section>
+    <section class="resource-section blog-library" id="blog-library">
+        <div class="resource-section-heading">
+            <span class="resource-kicker">EXPLORE ARTICLES</span>
+            <h2>Knowledge for <span>every journey.</span></h2>
+            <p>Explore topics that inspire learning and professional growth.</p>
+        </div>
+        <div class="blog-grid" id="blogGrid">
+            <article class="blog-card" data-category="technology" data-title="artificial intelligence changing the world" style="border: 1px solid #00b99c;">
+                <div class="blog-card-image">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85"
+                         alt="Artificial intelligence technology">
+                    <span class="blog-image-tag">TECHNOLOGY</span>
+                </div>
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+                        <span>Technology</span>
+                    </div>
+                    <h3>Understanding Artificial Intelligence and Its Impact</h3>
+                    <p>
+                        Discover the basics of AI and how it is changing
+                        the way people learn, work and interact with technology.
+                    </p>
+                    <a href="#" class="blog-read-link">
+                        Read Article <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+            <article class="blog-card" data-category="career" data-title="how to build a strong resume as a fresher" style="border: 1px solid #00b99c;">
+                <div class="blog-card-image">
+                    <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=900&q=85"
+                         alt="Resume and professional documents">
+                    <span class="blog-image-tag">CAREER</span>
+                </div>
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span><i class="fa-regular fa-clock"></i> 6 min read</span>
+                        <span>Career</span>
+                    </div>
+                    <h3>How to Build a Strong Resume as a Fresher</h3>
+                    <p>
+                        Learn how to highlight projects, education,
+                        skills and experiences in a professional resume.
+                    </p>
+                    <a href="placement3.html" class="blog-read-link">
+                        Explore Career Guide <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+            <article class="blog-card" data-category="education" data-title="effective learning habits students" style="border: 1px solid #00b99c;">
+                <div class="blog-card-image">
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=85"
+                         alt="Student studying and writing notes">
+                    <span class="blog-image-tag">EDUCATION</span>
+                </div>
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span><i class="fa-regular fa-clock"></i> 4 min read</span>
+                        <span>Education</span>
+                    </div>
+                    <h3>Effective Learning Habits Every Student Can Develop</h3>
+                    <p>
+                        Explore practical habits that can help you
+                        stay organised, focused and consistent.
+                    </p>
+                    <a href="resources1.html" class="blog-read-link">
+                        Explore Resources <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+            <article class="blog-card" data-category="business" data-title="communication skills workplace" style="border: 1px solid #00b99c;">
+                <div class="blog-card-image">
+                    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"
+                         alt="Professionals communicating in a team">
+                    <span class="blog-image-tag">BUSINESS</span>
+                </div>
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+                        <span>Business</span>
+                    </div>
+                    <h3>Why Communication Skills Matter in the Workplace</h3>
+                    <p>
+                        Understand how communication helps build
+                        collaboration, confidence and professional relationships.
+                    </p>
+                    <a href="courses2.html" class="blog-read-link">
+                        Explore Business Courses <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+            <article class="blog-card" data-category="technology" data-title="web development roadmap beginners" style="border: 1px solid #00b99c;">
+                <div class="blog-card-image">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85"
+                         alt="Computer displaying web development code">
+                    <span class="blog-image-tag">TECHNOLOGY</span>
+                </div>
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span><i class="fa-regular fa-clock"></i> 7 min read</span>
+                        <span>Technology</span>
+                    </div>
+                    <h3>A Beginner's Roadmap to Web Development</h3>
+                    <p>
+                        Explore the skills and technologies beginners
+                        can learn to start their web development journey.
+                    </p>
+                    <a href="courses1.html" class="blog-read-link">
+                        Explore Courses <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+            <article class="blog-card" data-category="career" data-title="preparing for job interviews" style="border: 1px solid #00b99c;">
+                <div class="blog-card-image">
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=900&q=85"
+                         alt="Professional interview preparation">
+                    <span class="blog-image-tag">CAREER</span>
+                </div>
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+                        <span>Career</span>
+                    </div>
+                    <h3>Preparing for Your First Job Interview</h3>
+                    <p>
+                        Discover practical ways to prepare, communicate
+                        clearly and approach interviews with confidence.
+                    </p>
+                    <a href="placement3.html" class="blog-read-link">
+                        Interview Preparation <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+        </div>
+        <div class="resource-empty-state" id="blogEmpty">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <h3>No articles found</h3>
+            <p>Try searching with another keyword or category.</p>
+        </div>
+    </section>
+
+</main>
+
+<section class="placement-cta" style="margin-top: 80px;">
+    <div>
+        <span>LEARN SOMETHING NEW TODAY</span>
+        <h2>Knowledge opens doors to new possibilities.</h2>
+        <p>Continue exploring resources and courses to support your growth.</p>
+    </div>
+    <a href="resources1.html" class="resource-primary-btn">
+        Explore Resources <i class="fa-solid fa-arrow-right"></i>
+    </a>
+</section>
+
+<footer class="footer" id="contact">
+    <div class="footer-main">
+        <div class="footer-brand">
+            <a href="home.html" class="brand">
+                <img src="images/Logo1.png" alt="E-BrainOlogy Logo" class="footer-logo">
+            </a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="home.html">Home</a>
+            <a href="about1.html">About Us</a>
+            <a href="courses1.html">Courses</a>
+            <a href="Certification.html">Certification</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Support</h3>
+            <a href="placement3.html">Placement Assistance</a>
+            <a href="resources1.html">FAQs</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </div>
+        <div class="footer-column">
+            <h3>Connect With Us</h3>
+            <div class="footer-social">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="mailto:info@ebrainology.com" class="footer-contact">
+                <i class="fa-regular fa-envelope"></i> info@ebrainology.com
+            </a>
+            <a href="tel:+918100402401" class="footer-contact">
+                <i class="fa-solid fa-phone"></i> +91 81004 02401
+            </a>
+        </div>
+
+        <div class="footer-column newsletter">
+            <h3>Subscribe to Our Newsletter</h3>
+            <p>Get the latest updates and offers</p>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" id="newsletterEmail" placeholder="Your Email Address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div>© 2026 E-BrainOlogy. All Rights Reserved. | Learn • Grow • Achieve</div>
+        <div>Made with <i class="fa-solid fa-heart heart"></i> for a Better Tomorrow</div>
+    </div>
+</footer>
+<script src="script.js"></script>
+<script src="resources.js"></script>
+</body>
+</html>

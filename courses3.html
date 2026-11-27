@@ -1,0 +1,646 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="E-BrainOlogy - Learn, Grow and Achieve through industry-focused courses, internships and career support.">
+    <title>E-BrainOlogy | Learn • Grow • Achieve</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/courses.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="home.html" class="brand">
+            <img src="images/Logo.png"
+            alt="E-BrainOlogy Logo"
+            class="brand-logo">
+        </a>
+        <nav class="nav-links" id="navLinks">
+            <a href="home.html" class="active">Home</a>
+            <div class="nav-dropdown">
+                <a href="#about">About Us <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="about1.html">About E-BrainOlogy</a>
+                    <a href="about2.html">Our Mission</a>
+                    <a href="about3.html">Our Team</a>
+                </div>
+            </div>
+            <div class="nav-dropdown">
+                <a href="#courses">Courses <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="courses1.html">Technical Courses</a>
+                    <a href="courses2.html">Business Courses</a>
+                    <a href="courses3.html">Professional Courses</a>
+                </div>
+            </div>
+            <a href="Certification.html">Certification</a>
+            <div class="nav-dropdown">
+                <a href="#placement">Placement <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="placement1.html">Careers Providing</a>
+                    <a href="placement2.html">Career Support</a>
+                    <a href="placement3.html">Placement Assistance</a>
+                </div>
+            </div>
+            <div class="nav-dropdown">
+                <a href="#resources">Resources <i class="fa-solid fa-angle-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="resources1.html">Learning Materials</a>
+                    <a href="resources2.html">Blogs</a>
+                    <a href="resources3.html">FAQs</a>
+                </div>
+            </div>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="search-button" aria-label="Search" onclick="openSearch()">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <a href="register.html" class="get-started">
+                Get Started <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero course-hero">
+            <div class="page-hero-inner">
+                <span class="eyebrow">
+                    <i class="fa-solid fa-user-tie"></i>
+                    EXPLORE PROFESSIONAL LEARNING
+                </span>
+                <h1>
+                    Elevate Your Skills.
+                    <span>Empower Your Career.</span>
+                </h1>
+                <p>
+                    Explore professional development courses designed to
+                    strengthen your workplace skills, build confidence,
+                    improve communication and prepare you for new career
+                    opportunities.
+                </p>
+                <div class="breadcrumbs">
+                    <a href="home.html">Home</a>
+                    <i class="fa-solid fa-angle-right"></i>
+                    <a href="courses1.html">Technical Courses</a>
+                    <i class="fa-solid fa-angle-right"></i>
+                    <a href="courses2.html">Business Courses</a>
+                    <i class="fa-solid fa-angle-right"></i>
+                    <span>Professional Courses</span>
+                </div>
+            </div>
+            <div class="hero-orbit course-hero-orbit">
+                <div class="orbit-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+            </div>
+        </section>
+        <section class="course-navigation-section" style="margin-top: 20px;">
+            <div class="course-navigation-content">
+                <span class="section-kicker" style="color: #00b99c;">
+                    "EXPLORE MORE LEARNING PATHS"
+                </span>
+                <h2>
+                    Discover more
+                    <span>learning opportunities.</span>
+                </h2>
+                <p>
+                    Explore our different course categories and find
+                    the learning path that matches your goals.
+                </p>
+                <div class="course-navigation-buttons">
+                    <a href="courses1.html" class="course-nav-btn">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        Technical Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="courses2.html" class="course-nav-btn">
+                        <i class="fa-solid fa-briefcase"></i>
+                        Business Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="courses3.html" class="course-nav-btn">
+                        <i class="fa-solid fa-user-tie"></i>
+                        Professional Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="section courses-intro" style="margin-top: -70px;">
+            <div class="courses-intro-content">
+                <span class="section-kicker">
+                    "INVEST IN YOUR PROFESSIONAL GROWTH"
+                </span>
+                <h2>
+                    Build expertise.
+                    <span>Shape your future.</span>
+                </h2>
+                <p class="courses-intro-lead">
+                    Strengthen your abilities, expand your knowledge
+                    and prepare yourself for new professional opportunities.
+                </p>
+                <p>
+                    At E-BrainOlogy, our professional courses focus on
+                    developing valuable skills for personal and career
+                    growth. Explore communication, leadership, personality
+                    development, workplace skills and other professional
+                    learning areas to strengthen your capabilities and
+                    move confidently towards your goals.
+                </p>
+                <div class="courses-intro-points">
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Improve communication and interpersonal skills</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Strengthen leadership and workplace abilities</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Prepare for professional growth and new opportunities</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses-intro-visual">
+                <div class="courses-visual-decoration"></div>
+                <img
+                    src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1100&q=85"
+                    alt="Professional workspace for career development"
+                    loading="lazy"
+                >
+                <div class="courses-floating-card">
+                    <div class="courses-floating-icon">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+
+                    <div>
+                        <strong>Keep Improving</strong>
+                        <small>Grow Your Career</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section technical-courses-section">
+            <div class="section-heading">
+                <span class="section-kicker" style="color: #00b99c;">
+                    "EXPLORE OUR PROFESSIONAL LEARNING CATEGORIES"
+                </span>
+
+                <h2>
+                    Professional Courses for
+                    <span>Career Excellence</span>
+                </h2>
+
+                <p>
+                    Develop essential workplace skills, strengthen your
+                    professional capabilities and explore learning paths
+                    designed to support your career growth and success.
+                </p>
+            </div>
+            <div class="technical-course-grid">
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=85"
+                            alt="Professionals communicating in a workplace"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">WORKPLACE COMMUNICATION</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon blue">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <h3>Professional Communication</h3>
+                        <p>
+                            Improve your verbal, written and interpersonal
+                            communication skills for effective workplace
+                            interactions and professional relationships.
+                        </p>
+                        <div class="course-topics">
+                            <span>Verbal Communication</span>
+                            <span>Business Writing</span>
+                            <span>Active Listening</span>
+                            <span>Presentation Skills</span>
+                        </div>
+                        <a href="course-professional-communication.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=85"
+                            alt="Students developing personal and professional skills"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">PERSONAL GROWTH</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon orange">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+                        <h3>Personality Development</h3>
+                        <p>
+                            Build self-confidence, positive attitudes,
+                            interpersonal abilities and personal habits
+                            that support professional development.
+                        </p>
+                        <div class="course-topics">
+                            <span>Self-Confidence</span>
+                            <span>Body Language</span>
+                            <span>Self-Awareness</span>
+                            <span>Personal Growth</span>
+                        </div>
+                        <a href="course-personality-development.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=85"
+                            alt="Team leaders collaborating with colleagues"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">LEADERSHIP DEVELOPMENT</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon teal">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </div>
+                        <h3>Leadership Management Skills</h3>
+                        <p>
+                            Understand leadership principles, team coordination,
+                            delegation and decision-making for effective
+                            professional management.
+                        </p>
+                        <div class="course-topics">
+                            <span>Team Leadership</span>
+                            <span>Decision-Making</span>
+                            <span>Delegation</span>
+                            <span>Team Management</span>
+                        </div>
+                        <a href="course-leadership-management.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=800&q=85"
+                            alt="Professional job interview and recruitment discussion"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">CAREER PREPARATION</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon violet">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <h3>Interview Preparation & Communication</h3>
+                        <p>
+                            Prepare for job interviews by developing effective
+                            answering techniques, confidence and professional
+                            interview communication.
+                        </p>
+                        <div class="course-topics">
+                            <span>HR Interviews</span>
+                            <span>Mock Interviews</span>
+                            <span>Resume Discussion</span>
+                            <span>Interview Etiquette</span>
+                        </div>
+                        <a href="course-interview-preparation.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=800&q=85"
+                            alt="Professional resume and career documentation"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">CAREER BRANDING</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon blue">
+                            <i class="fa-solid fa-file-lines"></i>
+                        </div>
+                        <h3>Resume & LinkedIn Development</h3>
+                        <p>
+                            Learn to present your qualifications, experience
+                            and professional achievements through effective
+                            resumes and online profiles.
+                        </p>
+                        <div class="course-topics">
+                            <span>Resume Writing</span>
+                            <span>LinkedIn Profile</span>
+                            <span>Personal Branding</span>
+                            <span>Portfolio Building</span>
+                        </div>
+                        <a href="course-resume-linkedin.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=85"
+                            alt="Planning work schedules and managing productivity"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">PERSONAL PRODUCTIVITY</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon orange">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <h3>Time & Productivity Management</h3>
+                        <p>
+                            Develop effective time-management habits,
+                            prioritize responsibilities and improve
+                            personal and workplace productivity.
+                        </p>
+                        <div class="course-topics">
+                            <span>Time Management</span>
+                            <span>Goal Setting</span>
+                            <span>Task Prioritization</span>
+                            <span>Work Planning</span>
+                        </div>
+                        <a href="course-time-productivity.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=85"
+                            alt="Professionals analyzing information and solving problems"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">THINKING & ANALYSIS</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon teal">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <h3>Critical Thinking & Problem Solving</h3>
+                        <p>
+                            Strengthen analytical reasoning, evaluate
+                            challenges and develop structured approaches
+                            to solving professional problems.
+                        </p>
+                        <div class="course-topics">
+                            <span>Critical Thinking</span>
+                            <span>Logical Reasoning</span>
+                            <span>Decision Analysis</span>
+                            <span>Problem Solving</span>
+                        </div>
+                        <a href="course-critical-thinking.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=85"
+                            alt="Colleagues working together in a professional environment"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">WORKPLACE EXCELLENCE</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon violet">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <h3>Workplace Ethics & Professionalism</h3>
+                        <p>
+                            Understand workplace responsibilities, professional
+                            conduct, accountability and ethical practices
+                            in organizational environments.
+                        </p>
+                        <div class="course-topics">
+                            <span>Workplace Ethics</span>
+                            <span>Professional Conduct</span>
+                            <span>Accountability</span>
+                            <span>Workplace Values</span>
+                        </div>
+                        <a href="course-workplace-ethics.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="technical-course-card">
+                    <div class="technical-course-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=85"
+                            alt="Team members collaborating and sharing ideas"
+                            loading="lazy"
+                        >
+                        <span class="course-category-tag">COLLABORATION SKILLS</span>
+                    </div>
+                    <div class="technical-course-content">
+                        <div class="technical-course-icon orange">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+                        <h3>Teamwork & Collaboration Skills</h3>
+                        <p>
+                            Learn to work effectively with others, share ideas,
+                            manage team responsibilities and contribute
+                            positively to shared goals.
+                        </p>
+                        <div class="course-topics">
+                            <span>Team Coordination</span>
+                            <span>Collaboration</span>
+                            <span>Conflict Resolution</span>
+                            <span>Group Activities</span>
+                        </div>
+                        <a href="course-teamwork-collaboration.html" class="course-explore-link">
+                            Explore Course <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="section technical-benefits-section">
+            <div class="section-heading">
+                <span class="section-kicker" style="color: #00b99c;">
+                    "YOUR PROFESSIONAL LEARNING ADVANTAGE"
+                </span>
+                <h2>
+                    Invest in yourself.
+                    <span>Build a successful future.</span>
+                </h2>
+                <p>
+                    Develop essential professional skills, strengthen your
+                    workplace capabilities and build the confidence needed
+                    to grow in today's evolving professional environment.
+                </p>
+            </div>
+            <div class="technical-benefits-grid">
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon blue">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <h3>Professional Skill Development</h3>
+                    <p>
+                        Strengthen your communication, presentation and
+                        interpersonal skills to become more effective
+                        in professional environments.
+                    </p>
+                </article>
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon teal">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <h3>Workplace Communication</h3>
+                    <p>
+                        Improve your ability to express ideas, collaborate
+                        with colleagues and communicate confidently
+                        across different workplace situations.
+                    </p>
+                </article>
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon violet">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <h3>Confidence & Personal Growth</h3>
+                    <p>
+                        Develop self-confidence, critical thinking and
+                        problem-solving abilities to handle professional
+                        challenges with a positive mindset.
+                    </p>
+                </article>
+                <article class="technical-benefit-card">
+                    <div class="technical-benefit-icon orange">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                    <h3>Career Readiness</h3>
+                    <p>
+                        Prepare for interviews, understand workplace
+                        expectations and build the professional qualities
+                        needed to pursue new career opportunities.
+                    </p>
+                </article>
+            </div>
+        </section>
+        <section class="technical-journey-section">
+            <div class="technical-journey-content">
+                <span class="section-kicker">
+                    YOUR PROFESSIONAL FUTURE STARTS HERE
+                </span>
+                <h2>
+                    Grow your potential.
+                    <span>Shape your career.</span>
+                </h2>
+                <p>
+                    Every successful career begins with continuous learning.
+                    Develop your communication, leadership and workplace
+                    skills, build confidence and take meaningful steps
+                    towards your professional aspirations.
+                </p>
+                <a href="register.html" class="btn-light">
+                    Start Your Professional Journey
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="technical-journey-decoration">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" id="contact">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="home.html" class="brand">
+                    <img src="images/Logo1.png"
+                    alt="E-BrainOlogy Logo"
+                    class="footer-logo">
+                </a>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="home.html">Home</a>
+                <a href="about1.html">About Us</a>
+                <a href="courses1.html">Courses</a>
+                <a href="certification.html">Certification</a>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <a href="placement3.html">Placement Assistance</a>
+                <a href="resources1.html">FAQs</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+            <div class="footer-column">
+                <h3>Connect With Us</h3>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="youtube" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="#" class="instagram" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+                <a href="mailto:info@ebrainology.com" class="footer-contact">
+                    <i class="fa-regular fa-envelope"></i>
+                    info@ebrainology.com
+                </a>
+                <a href="tel:+918100402401" class="footer-contact">
+                    <i class="fa-solid fa-phone"></i>
+                    +91 81004 02401
+                </a>
+            </div>
+            <div class="footer-column newsletter">
+                <h3>Subscribe to Our Newsletter</h3>
+                <p>Get the latest updates and offers</p>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Your Email Address"
+                        required
+                    >
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>
+                © 2026 E-BrainOlogy. All Rights Reserved.
+                &nbsp; | &nbsp;
+                Learn • Grow • Achieve
+            </div>
+            <div>
+                Made with <i class="fa-solid fa-heart heart"></i>
+                for a Better Tomorrow
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

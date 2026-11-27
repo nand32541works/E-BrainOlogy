@@ -1,0 +1,676 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact E-BrainOlogy for course enquiries, certification training, internships and career support.">
+    <title>Contact Us | E-BrainOlogy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="home.html" class="brand">
+            <img
+                src="images/Logo.png"
+                alt="E-BrainOlogy Logo"
+                class="brand-logo"
+            >
+        </a>
+        <nav class="nav-links" id="navLinks">
+            <a href="home.html">Home</a>
+            <div class="nav-dropdown">
+                <a href="#about">
+                    About Us
+                    <i class="fa-solid fa-angle-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="about1.html">About E-BrainOlogy</a>
+                    <a href="about2.html">Our Mission</a>
+                    <a href="about3.html">Our Team</a>
+                </div>
+            </div>
+            <div class="nav-dropdown">
+                <a href="#courses">
+                    Courses
+                    <i class="fa-solid fa-angle-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="courses1.html">Technical Courses</a>
+                    <a href="courses2.html">Business Courses</a>
+                    <a href="courses3.html">Professional Courses</a>
+                </div>
+            </div>
+            <a href="Certification.html">Certification</a>
+            <div class="nav-dropdown">
+                <a href="#placement">
+                    Placement
+                    <i class="fa-solid fa-angle-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="placement1.html">Careers Providing</a>
+                    <a href="placement2.html">Career Support</a>
+                    <a href="placement3.html">Placement Assistance</a>
+                </div>
+            </div>
+            <div class="nav-dropdown">
+                <a href="#resources">
+                    Resources
+                    <i class="fa-solid fa-angle-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="resources1.html">Learning Materials</a>
+                    <a href="resources2.html">Blogs</a>
+                    <a href="resources3.html">FAQs</a>
+                </div>
+            </div>
+            <a href="contact.html" class="active">Contact Us</a>
+        </nav>
+        <div class="nav-actions">
+            <button
+                class="search-button"
+                aria-label="Search"
+                onclick="openSearch()"
+            >
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <a href="register.html" class="get-started">
+                Get Started
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button
+                class="menu-toggle"
+                onclick="toggleMenu()"
+                aria-label="Toggle menu"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="contact-hero">
+            <div class="contact-hero-content">
+                <span class="contact-eyebrow">
+                    <i class="fa-solid fa-headset"></i>
+                    WE ARE HERE TO HELP YOU
+                </span>
+                <h1>
+                    Let's Start a
+                    <span>Conversation.</span>
+                </h1>
+                <p>
+                    Have questions about our courses, certification
+                    training, internships or career support?
+                    Get in touch with our team. We would be happy
+                    to help you find the right learning path.
+                </p>
+                <div class="contact-hero-buttons">
+                    <a href="#contact-form" class="contact-primary-btn">
+                        Send an Enquiry
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="tel:+918100402401" class="contact-secondary-btn">
+                        <i class="fa-solid fa-phone"></i>
+                        Call Us
+                    </a>
+                </div>
+                <div class="contact-hero-trust">
+                    <span>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Course Enquiries
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Learning Support
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Career Guidance
+                    </span>
+                </div>
+            </div>
+            <div class="contact-hero-visual">
+                <div class="contact-hero-circle"></div>
+                <div class="contact-visual-card">
+                    <div class="contact-visual-icon">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <span class="contact-visual-label">
+                        LET'S CONNECT
+                    </span>
+                    <h3>
+                        Your Questions.
+                        <span>Our Support.</span>
+                    </h3>
+                    <p>
+                        Every great learning journey
+                        begins with a conversation.
+                    </p>
+                    <div class="contact-visual-footer">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        Learn • Grow • Achieve
+                    </div>
+                </div>
+                <div class="contact-floating-icon contact-float-one" style="border: 1px solid #00b99c;">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-floating-icon contact-float-two" style="border: 1px solid #00b99c;">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-floating-icon contact-float-three" style="border: 1px solid #00b99c;">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+            </div>
+        </section>
+        <section class="contact-info-section" style="margin-top: -20px;">
+            <div class="contact-section-heading">
+                <span class="contact-section-kicker">
+                    "GET IN TOUCH"
+                </span>
+                <h2>
+                    We'd love to
+                    <span>hear from you.</span>
+                </h2>
+                <p>
+                    Choose the easiest way to connect with
+                    E-BrainOlogy. Our contact details are
+                    available below.
+                </p>
+            </div>
+            <div class="contact-info-grid">
+                <article class="contact-info-card">
+                    <div class="contact-info-icon blue">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>
+                        Have a question or need more information?
+                        Send us an email.
+                    </p>
+                    <a href="mailto:info@ebrainology.com">
+                        info@ebrainology.com
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </article>
+                <article class="contact-info-card">
+                    <div class="contact-info-icon teal">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>
+                        Want to discuss your learning goals?
+                        Connect with our team by phone.
+                    </p>
+                    <a href="tel:+918100402401">
+                        +91 81004 02401
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </article>
+                <article class="contact-info-card">
+                    <div class="contact-info-icon violet">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3>Learning Enquiries</h3>
+                    <p>
+                        Explore our technical, business,
+                        professional and certification
+                        learning pathways.
+                    </p>
+                    <a href="courses1.html">
+                        Explore Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
+            </div>
+        </section>
+        <section class="contact-main-section" id="contact-form">
+            <div class="contact-main-container">
+                <div class="contact-details-content">
+                    <span class="contact-section-kicker">
+                        CONNECT WITH E-BRAINOLOGY
+                    </span>
+                    <h2>
+                        Tell us how
+                        <span>we can help.</span>
+                    </h2>
+                    <p class="contact-details-description">
+                        Whether you are a student exploring
+                        learning opportunities, a professional
+                        looking to upgrade your skills or an
+                        organization interested in collaborating,
+                        we welcome your enquiry.
+                    </p>
+                    <div class="contact-detail-list">
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span>Email Address</span>
+                                <a href="mailto:info@ebrainology.com">
+                                    info@ebrainology.com
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <span>Phone Number</span>
+                                <a href="tel:+918100402401">
+                                    +91 81004 02401
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <span>Enquiry Support</span>
+                                <p>
+                                    Contact us through email
+                                    or phone for assistance.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-social-area">
+                        <h3>Follow Our Journey</h3>
+                        <p>
+                            Stay connected with E-BrainOlogy
+                            for learning updates and opportunities.
+                        </p>
+                        <div class="contact-social-links">
+                            <a href="#" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a href="#" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="#" aria-label="YouTube">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-card">
+                    <div class="contact-form-heading">
+                        <span>
+                            SEND US A MESSAGE
+                        </span>
+                        <h3>
+                            We'd love to hear from you.
+                        </h3>
+                        <p>
+                            Fill in the details below to prepare
+                            your enquiry.
+                        </p>
+                    </div>
+                    <form
+                        class="contact-form"
+                        action="mailto:info@ebrainology.com"
+                        method="post"
+                        enctype="text/plain"
+                    >
+                        <div class="contact-form-row">
+                            <div class="contact-form-group">
+                                <label for="firstName">
+                                    First Name
+                                </label>
+                                <input
+                                    type="text"
+                                    id="firstName"
+                                    name="First Name"
+                                    placeholder="Enter your first name"
+                                    required
+                                >
+                            </div>
+                            <div class="contact-form-group">
+                                <label for="lastName">
+                                    Last Name
+                                </label>
+                                <input
+                                    type="text"
+                                    id="lastName"
+                                    name="Last Name"
+                                    placeholder="Enter your last name"
+                                    required
+                                >
+                            </div>
+                        </div>
+                        <div class="contact-form-row">
+                            <div class="contact-form-group">
+                                <label for="email">
+                                    Email Address
+                                </label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="Email"
+                                    placeholder="Enter your email"
+                                    required
+                                >
+                            </div>
+                            <div class="contact-form-group">
+                                <label for="phone">
+                                    Phone Number
+                                </label>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="Phone"
+                                    placeholder="Enter your phone number"
+                                    required
+                                >
+                            </div>
+                        </div>
+                        <div class="contact-form-group">
+                            <label for="subject">
+                                Subject
+                            </label>
+                            <select id="subject" name="Subject" required>
+                                <option value="" disabled selected>
+                                    Select your enquiry
+                                </option>
+                                <option value="Technical Courses">
+                                    Technical Courses
+                                </option>
+                                <option value="Business Courses">
+                                    Business Courses
+                                </option>
+                                <option value="Professional Courses">
+                                    Professional Courses
+                                </option>
+                                <option value="Global Certifications">
+                                    Global Certifications
+                                </option>
+                                <option value="Internship Opportunities">
+                                    Internship Opportunities
+                                </option>
+                                <option value="Placement Assistance">
+                                    Placement Assistance
+                                </option>
+                                <option value="General Enquiry">
+                                    General Enquiry
+                                </option>
+                            </select>
+                        </div>
+                        <div class="contact-form-group">
+                            <label for="message">
+                                Your Message
+                            </label>
+                            <textarea
+                                id="message"
+                                name="Message"
+                                rows="5"
+                                placeholder="Tell us how we can help you..."
+                                required
+                            >
+                            </textarea>
+                        </div>
+                        <div class="contact-form-consent">
+                            <input
+                                type="checkbox"
+                                id="consent"
+                                required
+                            >
+                            <label for="consent">
+                                I agree to be contacted regarding
+                                my enquiry.
+                            </label>
+                        </div>
+                        <button type="submit" class="contact-submit-btn">
+                            Prepare My Enquiry
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <p class="contact-form-note">
+                            <i class="fa-solid fa-lock"></i>
+                            Your information should only be used
+                            to respond to your enquiry.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section class="contact-support-section">
+            <div class="contact-section-heading">
+                <span class="contact-section-kicker">
+                    HOW WE CAN SUPPORT YOU
+                </span>
+                <h2>
+                    Your goals matter.
+                    <span>Let's move forward together.</span>
+                </h2>
+                <p>
+                    Connect with us to explore the learning
+                    and development opportunities available
+                    through E-BrainOlogy.
+                </p>
+            </div>
+            <div class="contact-support-grid">
+                <article class="contact-support-card">
+                    <div class="contact-support-icon blue">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3>Course Information</h3>
+                    <p>
+                        Get information about our learning
+                        programs, course topics and
+                        available learning pathways.
+                    </p>
+                    <a href="courses1.html">
+                        Explore Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
+                <article class="contact-support-card">
+                    <div class="contact-support-icon teal">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3>Certification Training</h3>
+                    <p>
+                        Enquire about certification preparation
+                        pathways and technology-focused
+                        learning opportunities.
+                    </p>
+                    <a href="Certification.html">
+                        Explore Certifications
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
+                <article class="contact-support-card">
+                    <div class="contact-support-icon violet">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <h3>Career Support</h3>
+                    <p>
+                        Learn more about career development,
+                        professional preparation and
+                        placement assistance.
+                    </p>
+                    <a href="placement3.html">
+                        Explore Career Support
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
+            </div>
+        </section>
+        <section class="contact-faq-section">
+            <div class="contact-section-heading">
+                <span class="contact-section-kicker">
+                    FREQUENTLY ASKED QUESTIONS
+                </span>
+                <h2>
+                    Have questions?
+                    <span>We have answers.</span>
+                </h2>
+                <p>
+                    Here are a few common questions to help
+                    you get started.
+                </p>
+            </div>
+            <div class="contact-faq-container">
+                <details class="contact-faq-item">
+                    <summary>
+                        How can I enquire about a course?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p>
+                        You can use the enquiry form on this page
+                        or contact us directly through our email
+                        address or phone number.
+                    </p>
+                </details>
+                <details class="contact-faq-item">
+                    <summary>
+                        How can I learn about certification training?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p>
+                        Visit our Certification page to explore
+                        the available learning pathways, or select
+                        Global Certifications in the enquiry form
+                        to contact us about your interests.
+                    </p>
+                </details>
+                <details class="contact-faq-item">
+                    <summary>
+                        Can I enquire about internships?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p>
+                        Yes. Select Internship Opportunities in
+                        the enquiry form and share your questions
+                        with our team.
+                    </p>
+                </details>
+                <details class="contact-faq-item">
+                    <summary>
+                        How can I get placement assistance information?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p>
+                        Visit the Placement Assistance section
+                        of our website or contact us to enquire
+                        about the available career support services.
+                    </p>
+                </details>
+            </div>
+        </section>
+        <section class="technical-journey-section" style="margin-top: 90px;">
+            <div class="technical-journey-content">
+                <span class="section-kicker">
+                    EVERY GREAT JOURNEY STARTS WITH A CONVERSATION
+                </span>
+                <h2>
+                    Ready to take your
+                    <strong style="color: #8ff5e5;">next step?</strong>
+                </h2>
+                 <p>
+                    Connect with E-BrainOlogy and explore
+                    opportunities to learn, grow and achieve
+                    your professional goals.
+                </p>
+                <a href="mailto:info@ebrainology.com" class="btn-light">
+                    Get in Touch
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="technical-journey-decoration">
+                <i class="fa-solid fa-paper-plane"></i>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" id="contact">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="home.html" class="brand">
+                    <img
+                        src="images/Logo1.png"
+                        alt="E-BrainOlogy Logo"
+                        class="footer-logo"
+                    >
+                </a>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="home.html">Home</a>
+                <a href="about1.html">About Us</a>
+                <a href="courses1.html">Courses</a>
+                <a href="Certification.html">Certification</a>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <a href="placement3.html">Placement Assistance</a>
+                <a href="resources1.html">FAQs</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+            <div class="footer-column">
+                <h3>Connect With Us</h3>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="youtube" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="#" class="instagram" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+                <a href="mailto:info@ebrainology.com" class="footer-contact">
+                    <i class="fa-regular fa-envelope"></i>
+                    info@ebrainology.com
+                </a>
+                <a href="tel:+918100402401" class="footer-contact">
+                    <i class="fa-solid fa-phone"></i>
+                    +91 81004 02401
+                </a>
+            </div>
+            <div class="footer-column newsletter">
+                <h3>Subscribe to Our Newsletter</h3>
+                <p>Get the latest updates and offers</p>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Your Email Address"
+                        required
+                    >
+                    <button type="submit">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>
+                © 2026 E-BrainOlogy. All Rights Reserved.
+                &nbsp; | &nbsp;
+                Learn • Grow • Achieve
+            </div>
+            <div>
+                Made with
+                <i class="fa-solid fa-heart heart"></i>
+                for a Better Tomorrow
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

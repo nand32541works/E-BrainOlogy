@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore learning materials, study guides, notes and resources at E-BrainOlogy.">
+    <title>Learning Materials | E-BrainOlogy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/resources.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="home.html" class="brand">
+        <img src="images/Logo.png" alt="E-BrainOlogy Logo" class="brand-logo">
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="home.html">Home</a>
+
+        <div class="nav-dropdown">
+            <a href="#about">About Us <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="about1.html">About E-BrainOlogy</a>
+                <a href="about2.html">Our Mission</a>
+                <a href="about3.html">Our Team</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <a href="#courses">Courses <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="courses1.html">Technical Courses</a>
+                <a href="courses2.html">Business Courses</a>
+                <a href="courses3.html">Professional Courses</a>
+            </div>
+        </div>
+
+        <a href="Certification.html">Certification</a>
+
+        <div class="nav-dropdown">
+            <a href="#placement">Placement <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="placement1.html">Careers Providing</a>
+                <a href="placement2.html">Career Support</a>
+                <a href="placement3.html">Placement Assistance</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <a href="#resources" class="active">Resources <i class="fa-solid fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="resources1.html">Learning Materials</a>
+                <a href="resources2.html">Blogs</a>
+                <a href="resources3.html">FAQs</a>
+            </div>
+        </div>
+
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="search-button" aria-label="Search" onclick="openSearch()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <a href="register.html" class="get-started">
+            Get Started <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+<main>
+    <section class="resource-hero materials-hero" style="margin-top: -10px;">
+        <div class="resource-hero-content">
+            <span class="resource-eyebrow" style="border: 1px solid #00b99c; color: #0651b8;">
+                <i class="fa-solid fa-book-open"></i>
+                YOUR LEARNING RESOURCE HUB
+            </span>
+
+            <h1>
+                Learn Smarter.
+                <span>Grow Faster.</span>
+            </h1>
+
+            <p>
+                Explore carefully organised learning materials, study guides,
+                notes and educational resources designed to help you build
+                knowledge, strengthen skills and move forward confidently.
+            </p>
+
+            <div class="resource-hero-buttons">
+                <a href="#learning-library" class="resource-primary-btn">
+                    Explore Materials <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="courses1.html" class="resource-outline-btn">
+                    Explore Courses
+                </a>
+            </div>
+
+            <div class="resource-hero-points">
+                <span><i class="fa-solid fa-circle-check"></i> Learning Guides</span>
+                <span><i class="fa-solid fa-circle-check"></i> Study Resources</span>
+                <span><i class="fa-solid fa-circle-check"></i> Skill Development</span>
+            </div>
+        </div>
+
+        <div class="resource-hero-visual">
+            <div class="resource-hero-image">
+                <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=1200&q=85"
+                     alt="Books and learning materials">
+            </div>
+
+            <div class="resource-floating-card resource-float-one">
+                <i class="fa-solid fa-book"></i>
+                <div>
+                    <strong>Knowledge Library</strong>
+                    <small>Explore and keep learning</small>
+                </div>
+            </div>
+
+            <div class="resource-floating-card resource-float-two">
+                <i class="fa-solid fa-lightbulb"></i>
+                <div>
+                    <strong>Learn Something New</strong>
+                    <small>Build knowledge every day</small>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="resource-section resource-intro">
+        <div class="resource-section-heading">
+            <span class="resource-kicker">LEARNING LIBRARY</span>
+            <h2>Resources that support your <span>learning journey.</span></h2>
+            <p>
+                Find helpful materials that support your learning,
+                improve understanding and help you apply concepts
+                in your academic and professional journey.
+            </p>
+        </div>
+        <div class="resource-feature-grid">
+            <article class="resource-feature-card" style="border: 1px solid #00b99c;">
+                <div class="resource-feature-icon blue">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <h3>Study Guides</h3>
+                <p>Structured guides to help you understand important concepts.</p>
+            </article>
+            <article class="resource-feature-card" style="border: 1px solid #00b99c;">
+                <div class="resource-feature-icon teal">
+                    <i class="fa-solid fa-file-lines"></i>
+                </div>
+                <h3>Learning Notes</h3>
+                <p>Organised notes for revision and knowledge reinforcement.</p>
+            </article>
+            <article class="resource-feature-card" style="border: 1px solid #00b99c;">
+                <div class="resource-feature-icon violet">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>Technical Resources</h3>
+                <p>Explore coding, technology and practical learning content.</p>
+            </article>
+            <article class="resource-feature-card" style="border: 1px solid #00b99c;">
+                <div class="resource-feature-icon orange">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <h3>Career Resources</h3>
+                <p>Build professional knowledge and career readiness.</p>
+            </article>
+        </div>
+    </section>
+    <section class="resource-section resource-library" id="learning-library">
+        <div class="resource-section-heading">
+            <span class="resource-kicker">EXPLORE OUR LIBRARY</span>
+            <h2>Find the resources you <span>need.</span></h2>
+            <p>
+                Explore resources across different learning categories.
+                Select a category to discover relevant materials.
+            </p>
+        </div>
+        <div class="material-grid" id="materialGrid">
+            <article class="material-card" data-category="technology" data-title="programming fundamentals" style="border: 1px solid #00b99c;">
+                <div class="material-card-top">
+                    <div class="material-icon blue">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <span class="material-label" style="color: rgb(0, 0, 39);">TECHNOLOGY</span>
+                </div>
+                <h3>Programming Fundamentals</h3>
+                <p>
+                    Start building your programming knowledge with
+                    fundamental coding concepts and logic.
+                </p>
+                <div class="material-meta">
+                    <span><i class="fa-solid fa-book"></i> Learning Guide</span>
+                    <span><i class="fa-solid fa-user-graduate"></i> Beginner</span>
+                </div>
+                <a href="courses1.html" class="material-link">
+                    Explore Learning <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+            <article class="material-card" data-category="technology" data-title="web development essentials" style="border: 1px solid #00b99c;">
+                <div class="material-card-top">
+                    <div class="material-icon teal">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <span class="material-label" style="color: rgb(0, 0, 39)">TECHNOLOGY</span>
+                </div>
+                <h3>Web Development Essentials</h3>
+                <p>
+                    Understand the fundamentals of websites,
+                    HTML, CSS and JavaScript.
+                </p>
+                <div class="material-meta">
+                    <span><i class="fa-solid fa-book"></i> Study Guide</span>
+                    <span><i class="fa-solid fa-user-graduate"></i> Beginner</span>
+                </div>
+                <a href="courses1.html" class="material-link">
+                    Explore Learning <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+            <article class="material-card" data-category="business" data-title="business communication" style="border: 1px solid #00b99c;">
+                <div class="material-card-top">
+                    <div class="material-icon orange">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <span class="material-label" style="color: rgb(0, 0, 39)">BUSINESS</span>
+                </div>
+                <h3>Business Communication</h3>
+                <p>
+                    Learn professional communication, presentation
+                    and workplace interaction fundamentals.
+                </p>
+                <div class="material-meta">
+                    <span><i class="fa-solid fa-book"></i> Learning Guide</span>
+                    <span><i class="fa-solid fa-user-graduate"></i> All Levels</span>
+                </div>
+                <a href="courses2.html" class="material-link">
+                    Explore Learning <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+            <article class="material-card" data-category="career" data-title="resume interview preparation" style="border: 1px solid #00b99c;">
+                <div class="material-card-top">
+                    <div class="material-icon violet">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <span class="material-label" style="color: rgb(0, 0, 39)">CAREER</span>
+                </div>
+                <h3>Resume & Interview Preparation</h3>
+                <p>
+                    Learn how to present your skills, prepare
+                    for interviews and communicate confidently.
+                </p>
+                <div class="material-meta">
+                    <span><i class="fa-solid fa-book"></i> Career Guide</span>
+                    <span><i class="fa-solid fa-user-graduate"></i> All Levels</span>
+                </div>
+                <a href="placement3.html" class="material-link">
+                    Explore Learning <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+            <article class="material-card" data-category="academic" data-title="study productivity time management" style="border: 1px solid #00b99c;">
+                <div class="material-card-top">
+                    <div class="material-icon pink">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <span class="material-label" style="color: rgb(0, 0, 39)">ACADEMIC</span>
+                </div>
+                <h3>Study & Time Management</h3>
+                <p>
+                    Improve your study routine, organise tasks
+                    and manage your time effectively.
+                </p>
+                <div class="material-meta">
+                    <span><i class="fa-solid fa-book"></i> Study Guide</span>
+                    <span><i class="fa-solid fa-user-graduate"></i> All Levels</span>
+                </div>
+                <a href="resources2.html" class="material-link">
+                    Read Related Blogs <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+            <article class="material-card" data-category="business" data-title="business management fundamentals" style="border: 1px solid #00b99c;">
+                <div class="material-card-top">
+                    <div class="material-icon gold">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <span class="material-label" style="color: rgb(0, 0, 39)">BUSINESS</span>
+                </div>
+                <h3>Business Management Basics</h3>
+                <p>
+                    Explore management fundamentals, business
+                    planning and organisational concepts.
+                </p>
+                <div class="material-meta">
+                    <span><i class="fa-solid fa-book"></i> Learning Guide</span>
+                    <span><i class="fa-solid fa-user-graduate"></i> Beginner</span>
+                </div>
+                <a href="courses2.html" class="material-link">
+                    Explore Learning <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+        </div>
+        <div class="resource-empty-state" id="materialEmpty">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <h3>No resources found</h3>
+            <p>Try searching with a different keyword or category.</p>
+        </div>
+    </section>
+    <section class="resource-section resource-tips">
+        <div class="resource-section-heading">
+            <span class="resource-kicker">MAKE LEARNING EFFECTIVE</span>
+            <h2>Build better <span>learning habits.</span></h2>
+            <p>Simple practices can make your learning journey more effective.</p>
+        </div>
+        <div class="resource-tips-grid">
+            <article style="border: 1px solid #00b99c;">
+                <i class="fa-solid fa-calendar-check"></i>
+                <h3>Stay Consistent</h3>
+                <p>Set a regular learning schedule and follow it.</p>
+            </article>
+            <article style="border: 1px solid #00b99c;">
+                <i class="fa-solid fa-pen-to-square"></i>
+                <h3>Take Notes</h3>
+                <p>Write down important concepts to reinforce learning.</p>
+            </article>
+            <article style="border: 1px solid #00b99c;">
+                <i class="fa-solid fa-laptop"></i>
+                <h3>Practice Regularly</h3>
+                <p>Apply concepts through exercises and projects.</p>
+            </article>
+            <article style="border: 1px solid #00b99c;">
+                <i class="fa-solid fa-repeat"></i>
+                <h3>Revise Often</h3>
+                <p>Revisit previously learned topics to strengthen understanding.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<section class="placement-cta" style="margin-top: 20px;">
+    <div>
+        <span>YOUR LEARNING JOURNEY STARTS HERE</span>
+        <h2>Keep learning. Keep growing. Keep moving forward.</h2>
+        <p>Explore courses and develop skills that help you achieve your goals.</p>
+    </div>
+    <a href="courses1.html" class="resource-primary-btn">
+        Explore Courses <i class="fa-solid fa-arrow-right"></i>
+    </a>
+</section>
+
+<footer class="footer" id="contact">
+    <div class="footer-main">
+        <div class="footer-brand">
+            <a href="home.html" class="brand">
+                <img src="images/Logo1.png" alt="E-BrainOlogy Logo" class="footer-logo">
+            </a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="home.html">Home</a>
+            <a href="about1.html">About Us</a>
+            <a href="courses1.html">Courses</a>
+            <a href="Certification.html">Certification</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Support</h3>
+            <a href="placement3.html">Placement Assistance</a>
+            <a href="resources1.html">FAQs</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Connect With Us</h3>
+            <div class="footer-social">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="mailto:info@ebrainology.com" class="footer-contact">
+                <i class="fa-regular fa-envelope"></i> info@ebrainology.com
+            </a>
+            <a href="tel:+918100402401" class="footer-contact">
+                <i class="fa-solid fa-phone"></i> +91 81004 02401
+            </a>
+        </div>
+
+        <div class="footer-column newsletter">
+            <h3>Subscribe to Our Newsletter</h3>
+            <p>Get the latest updates and offers</p>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" id="newsletterEmail" placeholder="Your Email Address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div>© 2026 E-BrainOlogy. All Rights Reserved. | Learn • Grow • Achieve</div>
+        <div>Made with <i class="fa-solid fa-heart heart"></i> for a Better Tomorrow</div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="resources.js"></script>
+</body>
+</html>
