@@ -1,6 +1,8 @@
 # 🧠 E-BrainOlogy — Learn • Grow • Achieve
 
-# Click here to check our website: https://nand32541works.github.io/E-BrainOlogy/
+---
+
+## Click here to check our website: https://nand32541works.github.io/E-BrainOlogy/
 
 A modern, responsive EdTech platform designed to empower students, graduates, and professionals through technical education, business learning, professional courses, skill development, and career opportunities.
 
